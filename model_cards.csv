@@ -1,0 +1,1001 @@
+model_id,model_name,developer,release_date,intended_use,out_of_scope_use,training_data,carbon_kg,license,known_limitations
+MDL303373,Gemini 1.5 Pro,Stability AI,2024-06-15,Forecasting,Misinformation,C4,39947,MIT,Jailbreak susceptibility
+MDL250659,Claude 3.5,OpenAI,2023-02-09,Translation,Financial Advice without disclosure,Dolma,13985,Apache 2.0,Math errors
+MDL185158,Phi-3,EleutherAI,2021-11-12,Speech Recognition,Surveillance,Common Crawl,40581,OpenRAIL,Reasoning gaps
+MDL953128,Llama 3 70B,Hugging Face,2021-10-02,Text Generation,Medical Advice,Mixed,4456,Apache 2.0,Outdated knowledge
+MDL428431,Qwen2 72B,Google,2025-06-07,Code Generation,Legal Counsel,Mixed,1241,Apache 2.0,Reasoning gaps
+MDL695189,Phi-3,Cohere,2023-05-06,Sentiment Analysis,Medical Advice,Mixed,21213,GPLv3,Context length
+MDL538128,DeepSeek V2,Anthropic,2021-07-31,Speech Recognition,Financial Advice without disclosure,The Pile,47869,CC-BY-4.0,Factual errors
+MDL398906,Falcon 180B,TII,2021-11-13,Summarization,Autonomous Weapons,FineWeb,33462,Llama Community,Context length
+MDL661505,Qwen2 72B,TII,2022-06-20,Sentiment Analysis,Legal Counsel,Wikipedia+Books,1517,CC-BY-NC-4.0,Math errors
+MDL762443,Claude 3.5,Hugging Face,2020-01-09,Summarization,Legal Counsel,Dolma,5572,CC-BY-4.0,Outdated knowledge
+MDL265660,Mistral Large,EleutherAI,2023-04-24,Sentiment Analysis,Autonomous Weapons,Common Crawl,15978,Research Only,Outdated knowledge
+MDL429897,Falcon 180B,OpenAI,2020-07-29,Speech Recognition,Child Content,Dolma,44079,Proprietary,Outdated knowledge
+MDL315727,Falcon 180B,Meta,2024-05-25,Speech Recognition,Child Content,Proprietary,39123,GPLv3,Math errors
+MDL236903,Claude 3.5,Meta,2023-03-05,Code Generation,Misinformation,Common Crawl,12100,Llama Community,Outdated knowledge
+MDL346933,Command R+,Hugging Face,2020-03-01,Object Detection,Child Content,ROOTS,41543,GPLv3,Language imbalance
+MDL971620,Mistral Large,Google,2020-08-06,Text Generation,Autonomous Weapons,The Pile,20555,OpenRAIL,Toxic output
+MDL699742,DeepSeek V2,Cohere,2022-09-04,Image Classification,Financial Advice without disclosure,ROOTS,15542,GPLv3,Factual errors
+MDL998088,Phi-3,TII,2022-09-11,Sentiment Analysis,Child Content,Dolma,5107,Custom,Context length
+MDL970529,Claude 3.5,TII,2023-06-22,Anomaly Detection,Medical Advice,The Pile,37872,Research Only,Language imbalance
+MDL669062,Phi-3,Anthropic,2023-10-08,Speech Recognition,Medical Advice,Wikipedia+Books,35941,GPLv3,Toxic output
+MDL138302,Qwen2 72B,OpenAI,2020-10-30,Translation,Financial Advice without disclosure,Proprietary,13608,CC-BY-NC-4.0,Bias
+MDL381054,Qwen2 72B,OpenAI,2024-05-11,Text Generation,Legal Counsel,Common Crawl,46656,Proprietary,Math errors
+MDL241418,Qwen2 72B,OpenAI,2023-06-25,Image Classification,Legal Counsel,Mixed,14808,Apache 2.0,Language imbalance
+MDL551741,Claude 3.5,Google,2023-03-22,Anomaly Detection,Misinformation,FineWeb,5051,Custom,Outdated knowledge
+MDL814337,Command R+,Mistral AI,2022-06-05,Translation,Autonomous Weapons,FineWeb,16456,Llama Community,Language imbalance
+MDL522490,Falcon 180B,OpenAI,2021-10-12,Forecasting,Child Content,Dolma,46629,Research Only,Outdated knowledge
+MDL800909,DeepSeek V2,Cohere,2025-03-21,Anomaly Detection,Autonomous Weapons,C4,10327,Custom,Math errors
+MDL548732,Gemini 1.5 Pro,Anthropic,2021-01-08,Image Classification,Child Content,Wikipedia+Books,24334,GPLv3,Factual errors
+MDL818606,Gemini 1.5 Pro,Mistral AI,2024-09-09,Text Generation,Child Content,ROOTS,23722,Research Only,Language imbalance
+MDL241677,DeepSeek V2,Stability AI,2020-10-24,Text Generation,Financial Advice without disclosure,Mixed,15050,Apache 2.0,Language imbalance
+MDL712775,Phi-3,TII,2022-12-10,Code Generation,Surveillance,Proprietary,26308,CC-BY-4.0,Hallucination
+MDL713612,Claude 3.5,Meta,2024-03-03,Code Generation,Medical Advice,C4,22203,MIT,Math errors
+MDL967173,DeepSeek V2,Stability AI,2021-08-03,Sentiment Analysis,Legal Counsel,ROOTS,8167,CC-BY-NC-4.0,Reasoning gaps
+MDL656761,DeepSeek V2,Anthropic,2024-08-10,Anomaly Detection,Misinformation,C4,21709,Llama Community,Outdated knowledge
+MDL505692,GPT-4o,Mistral AI,2021-09-02,Sentiment Analysis,Child Content,RedPajama,36421,Proprietary,Math errors
+MDL633865,GPT-4o,OpenAI,2023-09-28,Forecasting,Autonomous Weapons,Dolma,9580,GPLv3,Bias
+MDL210218,Mistral Large,Mistral AI,2024-08-21,Summarization,Misinformation,Common Crawl,27517,CC-BY-4.0,Reasoning gaps
+MDL653639,Llama 3 70B,TII,2023-09-04,Speech Recognition,Surveillance,C4,6445,CC-BY-4.0,Hallucination
+MDL674158,Llama 3 70B,EleutherAI,2025-05-27,Text Generation,Legal Counsel,ROOTS,30767,Proprietary,Factual errors
+MDL655111,Llama 3 70B,Mistral AI,2020-10-05,Anomaly Detection,Surveillance,Proprietary,18036,GPLv3,Factual errors
+MDL168322,Command R+,TII,2022-04-16,Speech Recognition,Legal Counsel,Common Crawl,47115,Proprietary,Toxic output
+MDL913482,Phi-3,EleutherAI,2022-02-19,Sentiment Analysis,Financial Advice without disclosure,Common Crawl,47220,CC-BY-4.0,Hallucination
+MDL688035,Claude 3.5,Hugging Face,2024-01-17,Anomaly Detection,Surveillance,Wikipedia+Books,17432,OpenRAIL,Hallucination
+MDL209238,Claude 3.5,Stability AI,2021-06-24,Object Detection,Financial Advice without disclosure,FineWeb,36209,GPLv3,Hallucination
+MDL218793,Llama 3 70B,TII,2023-11-21,Anomaly Detection,Child Content,FineWeb,33417,GPLv3,Outdated knowledge
+MDL614214,Qwen2 72B,Anthropic,2025-05-20,Translation,Medical Advice,Wikipedia+Books,22221,GPLv3,Hallucination
+MDL105275,GPT-4o,Meta,2023-09-10,Code Generation,Medical Advice,RedPajama,48377,GPLv3,Outdated knowledge
+MDL969561,Qwen2 72B,Meta,2022-12-18,Image Classification,Surveillance,C4,4389,Apache 2.0,Hallucination
+MDL562704,DeepSeek V2,EleutherAI,2022-02-25,Anomaly Detection,Surveillance,FineWeb,20946,MIT,Factual errors
+MDL648080,Falcon 180B,Meta,2025-01-17,Speech Recognition,Misinformation,Common Crawl,48597,CC-BY-4.0,Jailbreak susceptibility
+MDL304097,Mistral Large,Hugging Face,2022-08-18,Anomaly Detection,Surveillance,C4,34328,Custom,Hallucination
+MDL709578,GPT-4o,Google,2025-01-04,Sentiment Analysis,Autonomous Weapons,Wikipedia+Books,8163,OpenRAIL,Outdated knowledge
+MDL918328,Gemini 1.5 Pro,OpenAI,2024-07-08,Sentiment Analysis,Autonomous Weapons,FineWeb,25120,Proprietary,Factual errors
+MDL541015,GPT-4o,Meta,2022-09-02,Forecasting,Child Content,FineWeb,6795,MIT,Outdated knowledge
+MDL704485,Claude 3.5,OpenAI,2021-11-20,Summarization,Legal Counsel,FineWeb,30223,MIT,Jailbreak susceptibility
+MDL683874,GPT-4o,Meta,2023-06-13,Sentiment Analysis,Surveillance,ROOTS,13120,Llama Community,Factual errors
+MDL269672,Claude 3.5,Meta,2023-05-25,Code Generation,Misinformation,Dolma,12644,Apache 2.0,Jailbreak susceptibility
+MDL348439,Mistral Large,TII,2025-01-30,Translation,Autonomous Weapons,The Pile,4535,Custom,Context length
+MDL905176,Qwen2 72B,Cohere,2023-05-09,Image Classification,Medical Advice,RedPajama,29244,Custom,Hallucination
+MDL254526,Claude 3.5,Mistral AI,2022-04-21,Speech Recognition,Legal Counsel,The Pile,41646,Llama Community,Factual errors
+MDL519044,Llama 3 70B,Cohere,2022-07-18,Sentiment Analysis,Autonomous Weapons,Wikipedia+Books,35565,OpenRAIL,Toxic output
+MDL190544,Command R+,Google,2022-07-17,Anomaly Detection,Misinformation,FineWeb,37047,CC-BY-NC-4.0,Factual errors
+MDL190942,Llama 3 70B,Hugging Face,2020-08-01,Sentiment Analysis,Surveillance,RedPajama,24840,CC-BY-4.0,Outdated knowledge
+MDL128849,Command R+,TII,2020-08-22,Anomaly Detection,Medical Advice,FineWeb,5281,Research Only,Toxic output
+MDL676360,DeepSeek V2,Anthropic,2022-03-24,Speech Recognition,Autonomous Weapons,The Pile,38233,GPLv3,Outdated knowledge
+MDL951782,DeepSeek V2,Hugging Face,2025-06-09,Forecasting,Financial Advice without disclosure,Mixed,7433,Research Only,Hallucination
+MDL603492,Command R+,Google,2023-06-15,Speech Recognition,Misinformation,FineWeb,856,GPLv3,Jailbreak susceptibility
+MDL614548,Qwen2 72B,Cohere,2024-12-18,Object Detection,Child Content,Proprietary,46304,CC-BY-4.0,Context length
+MDL698039,Llama 3 70B,Hugging Face,2024-09-21,Anomaly Detection,Child Content,FineWeb,2577,Apache 2.0,Outdated knowledge
+MDL339292,Command R+,Cohere,2023-11-30,Code Generation,Misinformation,Common Crawl,2298,Custom,Factual errors
+MDL695875,Command R+,TII,2022-06-25,Text Generation,Autonomous Weapons,C4,13471,OpenRAIL,Outdated knowledge
+MDL651737,GPT-4o,EleutherAI,2020-08-01,Translation,Medical Advice,Dolma,28429,OpenRAIL,Math errors
+MDL586369,Llama 3 70B,Anthropic,2020-04-04,Image Classification,Misinformation,RedPajama,35527,Llama Community,Bias
+MDL719253,GPT-4o,EleutherAI,2020-08-26,Speech Recognition,Medical Advice,Dolma,7170,Research Only,Factual errors
+MDL192313,Llama 3 70B,Mistral AI,2023-08-11,Code Generation,Surveillance,C4,6899,MIT,Toxic output
+MDL687879,Llama 3 70B,OpenAI,2021-09-21,Code Generation,Child Content,Mixed,20530,OpenRAIL,Jailbreak susceptibility
+MDL308301,Command R+,Stability AI,2024-05-07,Text Generation,Financial Advice without disclosure,Mixed,4072,CC-BY-NC-4.0,Outdated knowledge
+MDL243634,Gemini 1.5 Pro,EleutherAI,2024-06-28,Translation,Surveillance,C4,13246,Apache 2.0,Hallucination
+MDL656212,GPT-4o,TII,2020-10-24,Image Classification,Legal Counsel,Common Crawl,31206,Llama Community,Toxic output
+MDL513973,Qwen2 72B,TII,2025-04-05,Image Classification,Surveillance,Mixed,47344,OpenRAIL,Factual errors
+MDL751938,GPT-4o,Hugging Face,2025-03-21,Anomaly Detection,Medical Advice,Proprietary,9853,GPLv3,Factual errors
+MDL765066,Claude 3.5,TII,2021-04-21,Translation,Surveillance,Dolma,25518,Custom,Reasoning gaps
+MDL248972,Llama 3 70B,Mistral AI,2023-11-17,Object Detection,Misinformation,C4,6206,OpenRAIL,Hallucination
+MDL747997,Gemini 1.5 Pro,EleutherAI,2024-11-03,Text Generation,Misinformation,Wikipedia+Books,13994,Llama Community,Context length
+MDL425900,Falcon 180B,Stability AI,2025-03-23,Speech Recognition,Medical Advice,Mixed,32384,MIT,Toxic output
+MDL876022,Llama 3 70B,Meta,2021-03-28,Forecasting,Child Content,Common Crawl,27812,Research Only,Outdated knowledge
+MDL273851,Mistral Large,OpenAI,2024-10-01,Object Detection,Legal Counsel,RedPajama,2145,Custom,Context length
+MDL941829,Claude 3.5,Anthropic,2021-01-16,Anomaly Detection,Legal Counsel,Proprietary,42110,GPLv3,Language imbalance
+MDL148571,Command R+,Hugging Face,2020-01-06,Object Detection,Surveillance,Wikipedia+Books,30315,Research Only,Jailbreak susceptibility
+MDL984740,Llama 3 70B,Google,2020-08-17,Code Generation,Child Content,Mixed,5981,GPLv3,Hallucination
+MDL939179,Falcon 180B,Cohere,2022-08-18,Image Classification,Financial Advice without disclosure,Common Crawl,14982,CC-BY-4.0,Factual errors
+MDL189009,Falcon 180B,Hugging Face,2024-01-13,Anomaly Detection,Financial Advice without disclosure,Mixed,18491,Proprietary,Factual errors
+MDL292289,Phi-3,Cohere,2022-07-13,Translation,Autonomous Weapons,The Pile,3933,Proprietary,Reasoning gaps
+MDL706339,Mistral Large,Meta,2020-03-31,Summarization,Autonomous Weapons,RedPajama,12016,GPLv3,Toxic output
+MDL453292,Command R+,Meta,2023-03-12,Forecasting,Legal Counsel,Dolma,26133,CC-BY-NC-4.0,Language imbalance
+MDL518255,Phi-3,Cohere,2024-08-18,Object Detection,Autonomous Weapons,RedPajama,24387,Llama Community,Hallucination
+MDL958041,Gemini 1.5 Pro,Hugging Face,2023-05-18,Image Classification,Financial Advice without disclosure,FineWeb,45553,CC-BY-4.0,Jailbreak susceptibility
+MDL876831,Mistral Large,Google,2024-08-25,Speech Recognition,Legal Counsel,FineWeb,9279,Llama Community,Hallucination
+MDL977744,Llama 3 70B,Google,2020-04-30,Summarization,Misinformation,RedPajama,285,CC-BY-4.0,Bias
+MDL662547,DeepSeek V2,Google,2024-10-21,Summarization,Medical Advice,RedPajama,10913,Custom,Toxic output
+MDL616581,Command R+,Stability AI,2025-01-06,Sentiment Analysis,Child Content,Wikipedia+Books,34518,Proprietary,Math errors
+MDL300404,GPT-4o,TII,2023-09-24,Image Classification,Autonomous Weapons,FineWeb,49009,Custom,Factual errors
+MDL682480,Phi-3,EleutherAI,2022-05-10,Object Detection,Financial Advice without disclosure,Dolma,929,Custom,Toxic output
+MDL333413,Phi-3,OpenAI,2022-07-26,Anomaly Detection,Legal Counsel,The Pile,19118,GPLv3,Outdated knowledge
+MDL268100,Mistral Large,Google,2022-04-16,Image Classification,Legal Counsel,FineWeb,30908,Custom,Reasoning gaps
+MDL490811,GPT-4o,TII,2023-03-31,Sentiment Analysis,Autonomous Weapons,ROOTS,35634,Proprietary,Language imbalance
+MDL674990,DeepSeek V2,OpenAI,2024-02-09,Image Classification,Legal Counsel,Proprietary,5165,Custom,Toxic output
+MDL727863,Command R+,OpenAI,2023-12-10,Image Classification,Autonomous Weapons,Mixed,10233,CC-BY-NC-4.0,Outdated knowledge
+MDL600584,Llama 3 70B,Cohere,2020-12-07,Text Generation,Financial Advice without disclosure,Dolma,23223,CC-BY-NC-4.0,Toxic output
+MDL385877,GPT-4o,Stability AI,2020-08-04,Text Generation,Medical Advice,Proprietary,49288,GPLv3,Language imbalance
+MDL541779,Gemini 1.5 Pro,OpenAI,2020-02-06,Object Detection,Financial Advice without disclosure,ROOTS,38370,Proprietary,Jailbreak susceptibility
+MDL441972,Command R+,Hugging Face,2022-03-06,Code Generation,Medical Advice,Mixed,20297,Research Only,Bias
+MDL259579,Gemini 1.5 Pro,Mistral AI,2025-05-05,Sentiment Analysis,Child Content,C4,4557,Llama Community,Language imbalance
+MDL165077,Llama 3 70B,TII,2020-02-03,Summarization,Misinformation,Wikipedia+Books,41689,MIT,Toxic output
+MDL340972,DeepSeek V2,Hugging Face,2025-03-21,Forecasting,Legal Counsel,Mixed,25407,Llama Community,Jailbreak susceptibility
+MDL187571,Mistral Large,Mistral AI,2024-11-12,Speech Recognition,Medical Advice,Dolma,31741,CC-BY-NC-4.0,Math errors
+MDL134740,Command R+,Meta,2023-02-24,Object Detection,Financial Advice without disclosure,The Pile,9995,Apache 2.0,Outdated knowledge
+MDL366698,Phi-3,Google,2022-10-11,Sentiment Analysis,Surveillance,Dolma,46963,MIT,Math errors
+MDL763467,Llama 3 70B,Mistral AI,2023-02-18,Summarization,Autonomous Weapons,C4,5693,Custom,Context length
+MDL726037,GPT-4o,Google,2021-02-26,Code Generation,Child Content,FineWeb,8759,MIT,Language imbalance
+MDL539466,Phi-3,Anthropic,2024-10-20,Object Detection,Child Content,Common Crawl,3517,Research Only,Hallucination
+MDL353041,GPT-4o,Hugging Face,2021-12-05,Object Detection,Autonomous Weapons,Common Crawl,35069,GPLv3,Outdated knowledge
+MDL764817,Phi-3,OpenAI,2023-04-12,Anomaly Detection,Legal Counsel,Dolma,30221,CC-BY-4.0,Reasoning gaps
+MDL611796,Claude 3.5,Mistral AI,2024-07-05,Translation,Surveillance,Common Crawl,37262,Custom,Jailbreak susceptibility
+MDL490458,Llama 3 70B,Cohere,2024-01-31,Code Generation,Legal Counsel,Wikipedia+Books,6557,Proprietary,Reasoning gaps
+MDL638601,Phi-3,Google,2023-11-29,Translation,Misinformation,ROOTS,2242,Custom,Reasoning gaps
+MDL797774,Falcon 180B,Stability AI,2024-12-09,Object Detection,Medical Advice,Dolma,21982,MIT,Jailbreak susceptibility
+MDL640456,Claude 3.5,EleutherAI,2023-08-21,Text Generation,Child Content,Dolma,27933,Llama Community,Outdated knowledge
+MDL218032,Mistral Large,Google,2025-03-13,Forecasting,Medical Advice,ROOTS,17359,CC-BY-4.0,Reasoning gaps
+MDL968824,Mistral Large,Cohere,2021-01-15,Code Generation,Misinformation,The Pile,37839,GPLv3,Factual errors
+MDL466003,Qwen2 72B,OpenAI,2021-10-22,Image Classification,Surveillance,C4,4239,MIT,Bias
+MDL364578,Mistral Large,Cohere,2024-06-04,Object Detection,Autonomous Weapons,ROOTS,30120,GPLv3,Reasoning gaps
+MDL124785,Llama 3 70B,Google,2020-05-22,Forecasting,Surveillance,ROOTS,24297,GPLv3,Outdated knowledge
+MDL745116,Mistral Large,OpenAI,2020-07-11,Speech Recognition,Misinformation,RedPajama,44138,Proprietary,Bias
+MDL220575,Qwen2 72B,EleutherAI,2020-12-31,Summarization,Medical Advice,RedPajama,42164,CC-BY-NC-4.0,Jailbreak susceptibility
+MDL701554,Llama 3 70B,EleutherAI,2023-03-14,Summarization,Surveillance,Mixed,49139,MIT,Context length
+MDL778569,Llama 3 70B,EleutherAI,2021-01-09,Speech Recognition,Autonomous Weapons,Common Crawl,37811,GPLv3,Math errors
+MDL921236,GPT-4o,Anthropic,2020-02-25,Summarization,Misinformation,Dolma,49513,Proprietary,Context length
+MDL561861,Llama 3 70B,Cohere,2021-09-22,Forecasting,Misinformation,C4,31414,Proprietary,Bias
+MDL934334,GPT-4o,Stability AI,2023-03-22,Sentiment Analysis,Child Content,C4,12540,Apache 2.0,Context length
+MDL425536,DeepSeek V2,Meta,2023-05-11,Object Detection,Misinformation,Common Crawl,14328,CC-BY-NC-4.0,Math errors
+MDL889761,GPT-4o,Stability AI,2020-05-25,Anomaly Detection,Legal Counsel,FineWeb,3738,Proprietary,Outdated knowledge
+MDL610952,Claude 3.5,EleutherAI,2022-11-05,Object Detection,Misinformation,C4,30155,Research Only,Context length
+MDL572995,Command R+,TII,2020-06-05,Text Generation,Medical Advice,Wikipedia+Books,29469,CC-BY-4.0,Math errors
+MDL984282,GPT-4o,Cohere,2022-08-09,Speech Recognition,Child Content,C4,38937,GPLv3,Bias
+MDL799236,Command R+,TII,2024-12-05,Object Detection,Child Content,C4,2004,Proprietary,Toxic output
+MDL891319,Mistral Large,Cohere,2022-10-16,Image Classification,Financial Advice without disclosure,Mixed,11106,Research Only,Language imbalance
+MDL260625,Qwen2 72B,Cohere,2020-12-29,Sentiment Analysis,Financial Advice without disclosure,Proprietary,22755,Llama Community,Toxic output
+MDL399613,GPT-4o,OpenAI,2023-04-29,Anomaly Detection,Legal Counsel,Wikipedia+Books,44598,Research Only,Outdated knowledge
+MDL628751,Claude 3.5,TII,2025-06-05,Translation,Autonomous Weapons,Proprietary,31233,Proprietary,Bias
+MDL836305,Claude 3.5,Mistral AI,2022-12-07,Sentiment Analysis,Legal Counsel,Common Crawl,49229,CC-BY-4.0,Reasoning gaps
+MDL578839,Gemini 1.5 Pro,Anthropic,2023-12-20,Summarization,Legal Counsel,Common Crawl,37605,GPLv3,Factual errors
+MDL370545,GPT-4o,Meta,2024-04-21,Anomaly Detection,Medical Advice,Dolma,32694,Custom,Toxic output
+MDL488033,Command R+,Hugging Face,2021-06-01,Speech Recognition,Financial Advice without disclosure,ROOTS,3034,Proprietary,Language imbalance
+MDL570719,GPT-4o,Cohere,2020-01-17,Anomaly Detection,Child Content,ROOTS,17805,Research Only,Outdated knowledge
+MDL891969,Gemini 1.5 Pro,Google,2020-04-08,Anomaly Detection,Misinformation,ROOTS,12889,Apache 2.0,Toxic output
+MDL541014,Qwen2 72B,Hugging Face,2024-05-05,Object Detection,Financial Advice without disclosure,Wikipedia+Books,6235,CC-BY-NC-4.0,Toxic output
+MDL791798,Command R+,Cohere,2020-07-23,Translation,Legal Counsel,FineWeb,26350,OpenRAIL,Language imbalance
+MDL565627,Claude 3.5,Stability AI,2023-10-23,Code Generation,Financial Advice without disclosure,FineWeb,19208,Proprietary,Toxic output
+MDL291666,Qwen2 72B,Mistral AI,2023-04-23,Translation,Medical Advice,ROOTS,7253,GPLv3,Jailbreak susceptibility
+MDL550960,Claude 3.5,OpenAI,2022-09-18,Speech Recognition,Medical Advice,ROOTS,10949,CC-BY-NC-4.0,Bias
+MDL608452,Llama 3 70B,EleutherAI,2020-02-01,Translation,Legal Counsel,FineWeb,37035,CC-BY-NC-4.0,Factual errors
+MDL478698,Llama 3 70B,Stability AI,2023-10-03,Summarization,Child Content,ROOTS,9018,Llama Community,Context length
+MDL476991,GPT-4o,Hugging Face,2024-05-22,Object Detection,Surveillance,Proprietary,29131,Custom,Outdated knowledge
+MDL837816,Llama 3 70B,Anthropic,2022-11-13,Sentiment Analysis,Surveillance,Common Crawl,28597,Research Only,Jailbreak susceptibility
+MDL904141,Mistral Large,TII,2020-01-25,Sentiment Analysis,Misinformation,Mixed,48706,Custom,Outdated knowledge
+MDL194753,Llama 3 70B,Hugging Face,2022-09-28,Code Generation,Autonomous Weapons,C4,35122,Custom,Factual errors
+MDL905827,Falcon 180B,Stability AI,2020-09-01,Sentiment Analysis,Autonomous Weapons,FineWeb,4953,Apache 2.0,Factual errors
+MDL347314,Claude 3.5,Google,2022-06-07,Anomaly Detection,Child Content,ROOTS,17237,OpenRAIL,Jailbreak susceptibility
+MDL234247,Phi-3,OpenAI,2022-11-24,Speech Recognition,Misinformation,Common Crawl,48586,CC-BY-4.0,Math errors
+MDL839682,Command R+,Google,2024-10-19,Image Classification,Medical Advice,C4,32912,Llama Community,Math errors
+MDL424113,Mistral Large,Mistral AI,2024-07-17,Object Detection,Misinformation,RedPajama,49505,CC-BY-NC-4.0,Jailbreak susceptibility
+MDL140989,Claude 3.5,Mistral AI,2021-07-20,Forecasting,Child Content,Common Crawl,9037,CC-BY-NC-4.0,Bias
+MDL555210,Phi-3,TII,2020-08-03,Forecasting,Child Content,Proprietary,19877,Llama Community,Jailbreak susceptibility
+MDL168450,Phi-3,Anthropic,2020-07-03,Summarization,Surveillance,C4,4196,Llama Community,Language imbalance
+MDL480711,DeepSeek V2,EleutherAI,2020-04-11,Sentiment Analysis,Medical Advice,Mixed,26686,OpenRAIL,Language imbalance
+MDL465923,GPT-4o,TII,2023-02-14,Forecasting,Surveillance,Wikipedia+Books,41024,Llama Community,Language imbalance
+MDL771917,DeepSeek V2,Anthropic,2023-01-10,Sentiment Analysis,Autonomous Weapons,Common Crawl,47570,CC-BY-NC-4.0,Toxic output
+MDL145473,DeepSeek V2,Mistral AI,2023-04-10,Image Classification,Misinformation,Common Crawl,31241,GPLv3,Language imbalance
+MDL282960,Qwen2 72B,Stability AI,2022-10-11,Sentiment Analysis,Autonomous Weapons,Wikipedia+Books,43979,GPLv3,Factual errors
+MDL866687,Phi-3,Stability AI,2021-04-14,Code Generation,Legal Counsel,Proprietary,5832,CC-BY-4.0,Reasoning gaps
+MDL144755,Mistral Large,EleutherAI,2024-02-25,Speech Recognition,Misinformation,ROOTS,30687,Custom,Math errors
+MDL693959,Mistral Large,OpenAI,2023-08-04,Text Generation,Medical Advice,Wikipedia+Books,33642,Llama Community,Hallucination
+MDL365038,Falcon 180B,Google,2020-05-08,Anomaly Detection,Medical Advice,The Pile,18387,OpenRAIL,Factual errors
+MDL561657,DeepSeek V2,Cohere,2021-08-18,Summarization,Surveillance,FineWeb,49074,CC-BY-NC-4.0,Jailbreak susceptibility
+MDL232323,DeepSeek V2,Mistral AI,2022-08-10,Code Generation,Financial Advice without disclosure,Dolma,31671,Apache 2.0,Hallucination
+MDL493759,Qwen2 72B,TII,2022-05-02,Object Detection,Misinformation,Mixed,4578,CC-BY-NC-4.0,Toxic output
+MDL251846,Mistral Large,Mistral AI,2022-07-23,Forecasting,Surveillance,Dolma,6550,Apache 2.0,Hallucination
+MDL142297,Claude 3.5,Meta,2021-10-31,Anomaly Detection,Child Content,RedPajama,1756,Proprietary,Math errors
+MDL594077,Mistral Large,Stability AI,2022-03-03,Sentiment Analysis,Misinformation,Dolma,20121,Llama Community,Reasoning gaps
+MDL899414,Llama 3 70B,Anthropic,2024-10-22,Sentiment Analysis,Legal Counsel,Mixed,41786,CC-BY-NC-4.0,Bias
+MDL684253,GPT-4o,OpenAI,2022-07-22,Image Classification,Legal Counsel,The Pile,35741,Llama Community,Context length
+MDL718664,Qwen2 72B,Mistral AI,2020-06-13,Anomaly Detection,Child Content,Common Crawl,23644,Llama Community,Factual errors
+MDL985628,Gemini 1.5 Pro,Anthropic,2023-08-11,Sentiment Analysis,Legal Counsel,Dolma,33853,MIT,Outdated knowledge
+MDL543024,Mistral Large,Mistral AI,2020-01-19,Code Generation,Surveillance,Mixed,45876,Llama Community,Hallucination
+MDL707014,Falcon 180B,TII,2022-04-30,Speech Recognition,Medical Advice,Proprietary,31992,Custom,Reasoning gaps
+MDL175042,DeepSeek V2,Hugging Face,2022-11-23,Speech Recognition,Child Content,Mixed,45229,Llama Community,Reasoning gaps
+MDL101317,GPT-4o,Mistral AI,2022-06-21,Translation,Child Content,Common Crawl,11898,Llama Community,Factual errors
+MDL212902,DeepSeek V2,Google,2020-03-27,Image Classification,Child Content,ROOTS,7333,Proprietary,Jailbreak susceptibility
+MDL993637,DeepSeek V2,TII,2021-07-15,Sentiment Analysis,Legal Counsel,C4,23052,CC-BY-NC-4.0,Toxic output
+MDL624169,Gemini 1.5 Pro,EleutherAI,2025-02-18,Text Generation,Medical Advice,Wikipedia+Books,29165,MIT,Outdated knowledge
+MDL256710,Phi-3,OpenAI,2024-09-03,Code Generation,Medical Advice,C4,37343,GPLv3,Language imbalance
+MDL540242,GPT-4o,Stability AI,2023-04-10,Object Detection,Misinformation,Wikipedia+Books,31634,GPLv3,Language imbalance
+MDL442937,Phi-3,Hugging Face,2025-01-09,Anomaly Detection,Autonomous Weapons,Mixed,20442,Research Only,Bias
+MDL200842,Claude 3.5,Stability AI,2025-04-15,Object Detection,Medical Advice,Common Crawl,43282,Llama Community,Jailbreak susceptibility
+MDL363308,Gemini 1.5 Pro,EleutherAI,2021-12-11,Anomaly Detection,Legal Counsel,Dolma,39599,OpenRAIL,Reasoning gaps
+MDL863793,Command R+,Cohere,2020-10-12,Object Detection,Autonomous Weapons,RedPajama,21180,Research Only,Bias
+MDL284225,Falcon 180B,Hugging Face,2025-01-25,Sentiment Analysis,Autonomous Weapons,The Pile,45146,Custom,Hallucination
+MDL979141,Claude 3.5,Meta,2023-09-20,Object Detection,Misinformation,Dolma,40108,OpenRAIL,Context length
+MDL139445,DeepSeek V2,EleutherAI,2022-04-29,Anomaly Detection,Child Content,C4,327,MIT,Jailbreak susceptibility
+MDL838553,Llama 3 70B,TII,2021-01-04,Anomaly Detection,Financial Advice without disclosure,Common Crawl,29429,CC-BY-4.0,Context length
+MDL757417,Phi-3,Hugging Face,2024-07-11,Speech Recognition,Misinformation,RedPajama,1175,Llama Community,Toxic output
+MDL634939,Gemini 1.5 Pro,Google,2023-08-23,Translation,Medical Advice,Wikipedia+Books,31428,Apache 2.0,Factual errors
+MDL527921,Llama 3 70B,Hugging Face,2024-11-11,Summarization,Medical Advice,The Pile,37275,Proprietary,Toxic output
+MDL295940,DeepSeek V2,OpenAI,2021-09-22,Anomaly Detection,Financial Advice without disclosure,The Pile,29882,OpenRAIL,Factual errors
+MDL275060,Llama 3 70B,Cohere,2020-09-27,Text Generation,Medical Advice,Common Crawl,1115,CC-BY-4.0,Math errors
+MDL739284,Llama 3 70B,TII,2021-06-29,Anomaly Detection,Autonomous Weapons,Wikipedia+Books,42793,MIT,Context length
+MDL624225,Mistral Large,Meta,2021-11-15,Sentiment Analysis,Surveillance,ROOTS,19945,Proprietary,Bias
+MDL965934,Gemini 1.5 Pro,Anthropic,2022-11-10,Sentiment Analysis,Autonomous Weapons,Common Crawl,23132,CC-BY-4.0,Reasoning gaps
+MDL929873,Llama 3 70B,EleutherAI,2023-08-13,Anomaly Detection,Autonomous Weapons,Dolma,47119,MIT,Outdated knowledge
+MDL175753,Falcon 180B,Anthropic,2024-05-12,Object Detection,Legal Counsel,C4,43875,Research Only,Language imbalance
+MDL166252,Gemini 1.5 Pro,Google,2021-11-28,Anomaly Detection,Autonomous Weapons,The Pile,33928,CC-BY-4.0,Hallucination
+MDL115447,Claude 3.5,Stability AI,2022-01-23,Speech Recognition,Child Content,C4,6988,Llama Community,Language imbalance
+MDL506038,Claude 3.5,Cohere,2022-11-29,Object Detection,Autonomous Weapons,Dolma,47367,MIT,Hallucination
+MDL873487,Falcon 180B,Stability AI,2021-11-16,Text Generation,Legal Counsel,RedPajama,19535,Custom,Language imbalance
+MDL241961,GPT-4o,OpenAI,2021-02-24,Forecasting,Child Content,Mixed,30805,CC-BY-NC-4.0,Outdated knowledge
+MDL632484,Gemini 1.5 Pro,Cohere,2021-04-28,Anomaly Detection,Surveillance,Wikipedia+Books,39512,CC-BY-4.0,Toxic output
+MDL839689,Command R+,Google,2021-11-09,Text Generation,Legal Counsel,RedPajama,40250,MIT,Hallucination
+MDL273390,Command R+,Anthropic,2021-03-24,Summarization,Misinformation,RedPajama,11325,OpenRAIL,Language imbalance
+MDL321777,Mistral Large,EleutherAI,2020-06-24,Anomaly Detection,Surveillance,RedPajama,42403,Proprietary,Jailbreak susceptibility
+MDL664675,GPT-4o,OpenAI,2022-08-28,Speech Recognition,Autonomous Weapons,Common Crawl,34305,CC-BY-4.0,Bias
+MDL274604,Claude 3.5,Stability AI,2020-04-15,Summarization,Child Content,ROOTS,30059,OpenRAIL,Math errors
+MDL208074,Claude 3.5,OpenAI,2023-11-30,Speech Recognition,Autonomous Weapons,FineWeb,47956,Llama Community,Factual errors
+MDL301337,Command R+,OpenAI,2022-06-25,Image Classification,Child Content,C4,16239,OpenRAIL,Factual errors
+MDL465647,Gemini 1.5 Pro,Anthropic,2024-05-23,Sentiment Analysis,Surveillance,Wikipedia+Books,28881,OpenRAIL,Context length
+MDL890360,DeepSeek V2,EleutherAI,2024-09-01,Sentiment Analysis,Financial Advice without disclosure,Proprietary,16458,MIT,Hallucination
+MDL729245,GPT-4o,Hugging Face,2023-07-18,Sentiment Analysis,Autonomous Weapons,RedPajama,42712,GPLv3,Factual errors
+MDL489341,Phi-3,Mistral AI,2024-07-01,Forecasting,Misinformation,Mixed,4103,CC-BY-4.0,Bias
+MDL494950,Mistral Large,EleutherAI,2020-06-16,Sentiment Analysis,Child Content,RedPajama,48087,Apache 2.0,Bias
+MDL904415,Llama 3 70B,Google,2022-12-01,Speech Recognition,Child Content,C4,23256,Llama Community,Jailbreak susceptibility
+MDL848970,Mistral Large,Meta,2020-04-20,Translation,Child Content,Common Crawl,31465,CC-BY-NC-4.0,Factual errors
+MDL792546,Qwen2 72B,Anthropic,2022-04-10,Translation,Autonomous Weapons,Dolma,39065,Apache 2.0,Math errors
+MDL682157,Qwen2 72B,Mistral AI,2024-02-24,Image Classification,Legal Counsel,Dolma,29877,Llama Community,Math errors
+MDL514988,Mistral Large,EleutherAI,2024-12-17,Code Generation,Misinformation,Dolma,49878,Apache 2.0,Hallucination
+MDL402443,DeepSeek V2,Hugging Face,2024-07-14,Code Generation,Misinformation,RedPajama,41642,Proprietary,Math errors
+MDL104845,Command R+,Google,2023-10-23,Sentiment Analysis,Legal Counsel,Dolma,13929,Proprietary,Hallucination
+MDL712562,DeepSeek V2,OpenAI,2020-10-30,Summarization,Financial Advice without disclosure,Mixed,21851,MIT,Outdated knowledge
+MDL326135,Mistral Large,OpenAI,2023-04-01,Image Classification,Legal Counsel,C4,46353,CC-BY-NC-4.0,Hallucination
+MDL754212,Phi-3,OpenAI,2023-08-04,Anomaly Detection,Misinformation,Dolma,18912,Llama Community,Bias
+MDL445079,Qwen2 72B,Meta,2020-12-19,Code Generation,Medical Advice,Wikipedia+Books,34020,Proprietary,Factual errors
+MDL173126,Phi-3,TII,2022-05-29,Forecasting,Financial Advice without disclosure,FineWeb,28140,Proprietary,Reasoning gaps
+MDL692709,Llama 3 70B,Hugging Face,2024-12-23,Summarization,Medical Advice,ROOTS,27797,GPLv3,Bias
+MDL297792,Gemini 1.5 Pro,Anthropic,2020-02-26,Object Detection,Legal Counsel,C4,34945,Llama Community,Factual errors
+MDL963384,Phi-3,Hugging Face,2023-05-28,Speech Recognition,Autonomous Weapons,Proprietary,24309,Research Only,Jailbreak susceptibility
+MDL547704,Phi-3,OpenAI,2021-09-26,Forecasting,Financial Advice without disclosure,C4,24314,Custom,Reasoning gaps
+MDL182612,DeepSeek V2,Hugging Face,2024-09-14,Image Classification,Medical Advice,Mixed,38993,OpenRAIL,Reasoning gaps
+MDL651146,GPT-4o,TII,2022-10-30,Speech Recognition,Child Content,C4,21792,CC-BY-NC-4.0,Hallucination
+MDL922585,Command R+,Hugging Face,2021-08-04,Forecasting,Surveillance,FineWeb,40062,Custom,Factual errors
+MDL155347,Phi-3,EleutherAI,2024-06-26,Translation,Legal Counsel,FineWeb,21999,CC-BY-NC-4.0,Reasoning gaps
+MDL999855,Phi-3,Hugging Face,2024-01-30,Code Generation,Autonomous Weapons,Mixed,38318,Llama Community,Bias
+MDL239751,Llama 3 70B,Meta,2021-07-03,Translation,Autonomous Weapons,C4,37100,GPLv3,Factual errors
+MDL139244,Mistral Large,Anthropic,2020-06-04,Text Generation,Surveillance,The Pile,44248,Research Only,Math errors
+MDL583785,Claude 3.5,Cohere,2020-12-19,Anomaly Detection,Surveillance,Common Crawl,38005,CC-BY-NC-4.0,Factual errors
+MDL528999,Mistral Large,Meta,2023-03-08,Speech Recognition,Child Content,The Pile,15744,Custom,Math errors
+MDL694117,Falcon 180B,OpenAI,2024-11-03,Sentiment Analysis,Medical Advice,The Pile,5210,Llama Community,Bias
+MDL277754,DeepSeek V2,Anthropic,2022-03-01,Anomaly Detection,Autonomous Weapons,Proprietary,28469,MIT,Factual errors
+MDL744055,Qwen2 72B,Cohere,2020-11-13,Object Detection,Medical Advice,C4,43821,CC-BY-NC-4.0,Bias
+MDL432994,Mistral Large,Hugging Face,2021-07-04,Speech Recognition,Misinformation,Dolma,8184,Apache 2.0,Math errors
+MDL640930,GPT-4o,OpenAI,2024-07-31,Code Generation,Autonomous Weapons,Common Crawl,29456,Custom,Language imbalance
+MDL592025,Mistral Large,Meta,2021-06-08,Image Classification,Misinformation,Dolma,29322,Custom,Jailbreak susceptibility
+MDL635328,Llama 3 70B,Anthropic,2024-08-20,Code Generation,Legal Counsel,C4,45213,GPLv3,Outdated knowledge
+MDL759955,GPT-4o,OpenAI,2021-10-24,Sentiment Analysis,Financial Advice without disclosure,Proprietary,12275,OpenRAIL,Language imbalance
+MDL906502,Phi-3,EleutherAI,2023-05-13,Image Classification,Legal Counsel,C4,37738,MIT,Language imbalance
+MDL104708,Mistral Large,Hugging Face,2022-11-22,Summarization,Misinformation,RedPajama,30430,CC-BY-NC-4.0,Context length
+MDL268401,Falcon 180B,TII,2021-02-10,Summarization,Surveillance,Proprietary,23001,CC-BY-NC-4.0,Reasoning gaps
+MDL579300,Claude 3.5,Hugging Face,2022-01-21,Object Detection,Medical Advice,FineWeb,49437,Proprietary,Bias
+MDL120101,GPT-4o,EleutherAI,2022-07-31,Forecasting,Financial Advice without disclosure,The Pile,19200,Custom,Toxic output
+MDL678440,GPT-4o,Mistral AI,2021-07-26,Speech Recognition,Autonomous Weapons,Proprietary,26658,Apache 2.0,Factual errors
+MDL607573,DeepSeek V2,EleutherAI,2020-09-12,Text Generation,Medical Advice,Dolma,5161,GPLv3,Language imbalance
+MDL549957,Command R+,TII,2021-09-14,Forecasting,Autonomous Weapons,ROOTS,26674,Llama Community,Context length
+MDL445035,Qwen2 72B,EleutherAI,2024-04-02,Image Classification,Surveillance,FineWeb,22681,GPLv3,Hallucination
+MDL937114,DeepSeek V2,OpenAI,2020-05-08,Sentiment Analysis,Medical Advice,ROOTS,32080,Custom,Jailbreak susceptibility
+MDL907737,Command R+,Mistral AI,2022-12-27,Forecasting,Child Content,Proprietary,20378,Research Only,Toxic output
+MDL620743,Qwen2 72B,Meta,2024-01-27,Text Generation,Medical Advice,Mixed,39594,GPLv3,Language imbalance
+MDL663389,Command R+,Mistral AI,2021-01-12,Speech Recognition,Autonomous Weapons,The Pile,12597,OpenRAIL,Jailbreak susceptibility
+MDL180711,Claude 3.5,TII,2021-03-09,Sentiment Analysis,Autonomous Weapons,The Pile,49308,OpenRAIL,Toxic output
+MDL509300,Phi-3,Anthropic,2022-09-08,Speech Recognition,Child Content,Dolma,30174,Llama Community,Reasoning gaps
+MDL294925,Claude 3.5,TII,2024-05-28,Code Generation,Child Content,Wikipedia+Books,33389,OpenRAIL,Language imbalance
+MDL125543,Mistral Large,Stability AI,2023-12-20,Speech Recognition,Autonomous Weapons,FineWeb,45829,Research Only,Bias
+MDL232204,Claude 3.5,TII,2023-02-14,Anomaly Detection,Surveillance,The Pile,46681,Custom,Language imbalance
+MDL162151,DeepSeek V2,Meta,2021-06-30,Anomaly Detection,Misinformation,Dolma,39307,Apache 2.0,Reasoning gaps
+MDL348628,Mistral Large,EleutherAI,2023-06-24,Image Classification,Misinformation,Mixed,16355,Custom,Factual errors
+MDL531263,Falcon 180B,TII,2024-07-10,Summarization,Child Content,Wikipedia+Books,9846,OpenRAIL,Toxic output
+MDL461969,Command R+,Cohere,2024-03-24,Image Classification,Medical Advice,Mixed,46422,Llama Community,Context length
+MDL777542,DeepSeek V2,Stability AI,2025-04-07,Text Generation,Legal Counsel,FineWeb,28418,Custom,Reasoning gaps
+MDL541082,Llama 3 70B,Hugging Face,2022-06-12,Object Detection,Legal Counsel,C4,29643,CC-BY-NC-4.0,Toxic output
+MDL322178,Llama 3 70B,Cohere,2020-03-22,Summarization,Legal Counsel,Common Crawl,19644,CC-BY-4.0,Factual errors
+MDL211787,Llama 3 70B,Mistral AI,2022-08-13,Anomaly Detection,Medical Advice,Common Crawl,34937,Custom,Reasoning gaps
+MDL326067,Falcon 180B,OpenAI,2022-08-06,Translation,Misinformation,ROOTS,15972,CC-BY-NC-4.0,Toxic output
+MDL962340,DeepSeek V2,Stability AI,2021-11-23,Forecasting,Autonomous Weapons,Dolma,3998,OpenRAIL,Factual errors
+MDL796021,GPT-4o,Mistral AI,2024-02-06,Translation,Child Content,Proprietary,49720,Custom,Hallucination
+MDL868529,GPT-4o,Mistral AI,2025-01-01,Text Generation,Financial Advice without disclosure,FineWeb,1052,CC-BY-4.0,Hallucination
+MDL433944,Claude 3.5,Google,2023-10-08,Code Generation,Legal Counsel,The Pile,39165,GPLv3,Bias
+MDL895041,Gemini 1.5 Pro,OpenAI,2025-05-03,Code Generation,Medical Advice,RedPajama,22543,Research Only,Reasoning gaps
+MDL117805,DeepSeek V2,Google,2022-11-10,Text Generation,Surveillance,Mixed,17790,Custom,Bias
+MDL167922,Claude 3.5,Google,2021-06-13,Object Detection,Child Content,ROOTS,20485,Custom,Toxic output
+MDL563471,Gemini 1.5 Pro,EleutherAI,2024-05-08,Anomaly Detection,Child Content,Mixed,21093,Apache 2.0,Jailbreak susceptibility
+MDL421347,Llama 3 70B,Mistral AI,2022-11-19,Summarization,Financial Advice without disclosure,Common Crawl,38009,CC-BY-4.0,Hallucination
+MDL866053,Gemini 1.5 Pro,TII,2024-07-27,Code Generation,Medical Advice,Mixed,23352,OpenRAIL,Reasoning gaps
+MDL886832,GPT-4o,Meta,2020-04-16,Speech Recognition,Surveillance,FineWeb,21450,Research Only,Bias
+MDL280714,Mistral Large,Google,2021-05-03,Sentiment Analysis,Misinformation,Common Crawl,23749,Research Only,Jailbreak susceptibility
+MDL397469,Llama 3 70B,Google,2021-06-07,Image Classification,Surveillance,C4,890,OpenRAIL,Outdated knowledge
+MDL141828,Qwen2 72B,Google,2023-03-09,Image Classification,Legal Counsel,The Pile,1880,Custom,Math errors
+MDL615938,Falcon 180B,Cohere,2025-05-04,Text Generation,Misinformation,C4,23569,MIT,Toxic output
+MDL138600,GPT-4o,OpenAI,2025-05-03,Image Classification,Medical Advice,C4,44406,CC-BY-NC-4.0,Bias
+MDL992782,GPT-4o,Hugging Face,2022-09-30,Translation,Medical Advice,FineWeb,23197,Custom,Reasoning gaps
+MDL676286,Mistral Large,Google,2022-10-23,Sentiment Analysis,Child Content,ROOTS,4124,OpenRAIL,Factual errors
+MDL458571,Gemini 1.5 Pro,OpenAI,2023-10-21,Translation,Child Content,The Pile,47748,MIT,Jailbreak susceptibility
+MDL586706,Llama 3 70B,Meta,2022-12-05,Forecasting,Financial Advice without disclosure,Mixed,37751,CC-BY-4.0,Factual errors
+MDL472001,Command R+,Mistral AI,2022-12-05,Sentiment Analysis,Surveillance,RedPajama,7313,OpenRAIL,Outdated knowledge
+MDL118926,Claude 3.5,Mistral AI,2022-10-21,Speech Recognition,Financial Advice without disclosure,Common Crawl,8047,Custom,Math errors
+MDL372175,Falcon 180B,EleutherAI,2024-12-24,Summarization,Surveillance,Mixed,14661,Research Only,Hallucination
+MDL467398,Qwen2 72B,Stability AI,2025-01-16,Code Generation,Legal Counsel,C4,8438,Llama Community,Language imbalance
+MDL273437,Gemini 1.5 Pro,Meta,2020-10-25,Object Detection,Medical Advice,ROOTS,20141,OpenRAIL,Math errors
+MDL376803,Qwen2 72B,EleutherAI,2022-08-21,Text Generation,Financial Advice without disclosure,FineWeb,3706,Research Only,Outdated knowledge
+MDL757548,Claude 3.5,EleutherAI,2024-07-28,Sentiment Analysis,Medical Advice,The Pile,13749,Custom,Math errors
+MDL241929,Llama 3 70B,Hugging Face,2022-10-30,Image Classification,Child Content,ROOTS,13683,Proprietary,Context length
+MDL420933,GPT-4o,OpenAI,2023-06-30,Sentiment Analysis,Child Content,C4,10920,Apache 2.0,Math errors
+MDL961153,Phi-3,Anthropic,2021-08-07,Image Classification,Child Content,The Pile,33534,GPLv3,Outdated knowledge
+MDL703740,Gemini 1.5 Pro,Stability AI,2023-02-17,Code Generation,Surveillance,The Pile,17454,MIT,Outdated knowledge
+MDL232328,Qwen2 72B,Google,2020-05-23,Anomaly Detection,Medical Advice,The Pile,19630,CC-BY-NC-4.0,Reasoning gaps
+MDL577067,Llama 3 70B,Meta,2022-02-05,Summarization,Autonomous Weapons,RedPajama,35397,MIT,Context length
+MDL887718,Gemini 1.5 Pro,TII,2025-05-30,Forecasting,Financial Advice without disclosure,Common Crawl,30275,Proprietary,Jailbreak susceptibility
+MDL929099,Command R+,TII,2020-08-08,Text Generation,Medical Advice,Common Crawl,35333,OpenRAIL,Toxic output
+MDL967781,DeepSeek V2,Cohere,2025-05-04,Object Detection,Autonomous Weapons,Mixed,31382,Proprietary,Jailbreak susceptibility
+MDL860062,Claude 3.5,Stability AI,2024-01-17,Anomaly Detection,Autonomous Weapons,Wikipedia+Books,25109,CC-BY-NC-4.0,Outdated knowledge
+MDL785365,Gemini 1.5 Pro,Hugging Face,2021-05-09,Anomaly Detection,Legal Counsel,RedPajama,37383,GPLv3,Outdated knowledge
+MDL243812,Phi-3,OpenAI,2024-09-01,Sentiment Analysis,Financial Advice without disclosure,RedPajama,46689,MIT,Toxic output
+MDL334195,Command R+,TII,2022-01-03,Object Detection,Surveillance,FineWeb,22209,Custom,Language imbalance
+MDL417809,Gemini 1.5 Pro,OpenAI,2020-06-04,Image Classification,Legal Counsel,Dolma,16367,CC-BY-NC-4.0,Bias
+MDL977188,Llama 3 70B,Google,2023-11-25,Speech Recognition,Autonomous Weapons,ROOTS,34797,CC-BY-NC-4.0,Jailbreak susceptibility
+MDL274650,GPT-4o,Anthropic,2022-11-30,Image Classification,Child Content,Common Crawl,13624,OpenRAIL,Hallucination
+MDL490556,Llama 3 70B,Anthropic,2024-02-18,Code Generation,Child Content,Dolma,36681,Custom,Language imbalance
+MDL739122,GPT-4o,Hugging Face,2022-02-05,Sentiment Analysis,Surveillance,FineWeb,28188,OpenRAIL,Toxic output
+MDL235490,Llama 3 70B,Mistral AI,2021-04-30,Sentiment Analysis,Legal Counsel,Common Crawl,18458,Apache 2.0,Factual errors
+MDL638701,Llama 3 70B,EleutherAI,2020-04-11,Anomaly Detection,Child Content,RedPajama,23071,GPLv3,Bias
+MDL263540,Gemini 1.5 Pro,Mistral AI,2022-03-05,Forecasting,Autonomous Weapons,Wikipedia+Books,28780,CC-BY-NC-4.0,Toxic output
+MDL287891,Llama 3 70B,Cohere,2021-01-27,Text Generation,Misinformation,Common Crawl,14694,OpenRAIL,Math errors
+MDL505809,DeepSeek V2,Google,2024-02-17,Summarization,Surveillance,C4,39570,Custom,Context length
+MDL122759,Command R+,Anthropic,2024-06-08,Object Detection,Surveillance,C4,26318,MIT,Jailbreak susceptibility
+MDL552662,Gemini 1.5 Pro,Meta,2024-01-21,Anomaly Detection,Misinformation,ROOTS,40018,Custom,Math errors
+MDL775539,Mistral Large,Anthropic,2021-09-01,Speech Recognition,Autonomous Weapons,C4,25410,CC-BY-NC-4.0,Factual errors
+MDL398866,Phi-3,Cohere,2023-01-06,Text Generation,Surveillance,RedPajama,6807,Custom,Bias
+MDL738219,DeepSeek V2,EleutherAI,2022-08-15,Speech Recognition,Misinformation,Dolma,45991,Apache 2.0,Toxic output
+MDL701691,Qwen2 72B,Hugging Face,2020-10-05,Speech Recognition,Financial Advice without disclosure,ROOTS,33233,Apache 2.0,Language imbalance
+MDL557093,GPT-4o,Stability AI,2021-02-04,Forecasting,Surveillance,C4,34241,Proprietary,Language imbalance
+MDL518350,Llama 3 70B,TII,2025-05-22,Text Generation,Legal Counsel,ROOTS,40388,Proprietary,Reasoning gaps
+MDL246764,Qwen2 72B,Mistral AI,2025-04-02,Image Classification,Medical Advice,Wikipedia+Books,28134,Llama Community,Outdated knowledge
+MDL314569,Claude 3.5,EleutherAI,2022-06-21,Text Generation,Medical Advice,Mixed,23728,CC-BY-4.0,Outdated knowledge
+MDL597810,Command R+,EleutherAI,2023-07-05,Summarization,Autonomous Weapons,The Pile,8266,Llama Community,Toxic output
+MDL746748,Llama 3 70B,Mistral AI,2023-07-25,Image Classification,Surveillance,The Pile,37073,CC-BY-NC-4.0,Factual errors
+MDL315435,Claude 3.5,OpenAI,2020-01-17,Code Generation,Surveillance,Common Crawl,19008,Apache 2.0,Language imbalance
+MDL748517,Falcon 180B,EleutherAI,2022-11-10,Image Classification,Financial Advice without disclosure,Dolma,27022,CC-BY-NC-4.0,Outdated knowledge
+MDL770855,Phi-3,Stability AI,2024-10-16,Object Detection,Child Content,C4,5437,CC-BY-4.0,Reasoning gaps
+MDL116573,Claude 3.5,Google,2022-02-14,Anomaly Detection,Misinformation,RedPajama,33775,Apache 2.0,Toxic output
+MDL673432,Gemini 1.5 Pro,Meta,2021-02-01,Summarization,Autonomous Weapons,Proprietary,28704,Llama Community,Context length
+MDL522428,DeepSeek V2,EleutherAI,2022-04-03,Forecasting,Legal Counsel,The Pile,11361,Proprietary,Language imbalance
+MDL475483,Claude 3.5,OpenAI,2023-06-28,Code Generation,Misinformation,The Pile,9813,Research Only,Language imbalance
+MDL134923,Mistral Large,Anthropic,2021-05-02,Speech Recognition,Misinformation,Dolma,30446,Custom,Jailbreak susceptibility
+MDL607273,Claude 3.5,EleutherAI,2021-10-13,Sentiment Analysis,Autonomous Weapons,Dolma,29072,OpenRAIL,Outdated knowledge
+MDL996184,Falcon 180B,Stability AI,2022-03-03,Translation,Legal Counsel,Mixed,8662,MIT,Math errors
+MDL400687,DeepSeek V2,Hugging Face,2022-10-06,Anomaly Detection,Financial Advice without disclosure,FineWeb,30872,Apache 2.0,Bias
+MDL388918,Mistral Large,OpenAI,2024-02-28,Code Generation,Medical Advice,RedPajama,28868,OpenRAIL,Bias
+MDL302585,Claude 3.5,Hugging Face,2022-03-30,Translation,Medical Advice,ROOTS,16584,Llama Community,Hallucination
+MDL370145,Falcon 180B,Meta,2021-12-15,Anomaly Detection,Medical Advice,C4,45642,OpenRAIL,Hallucination
+MDL239001,Llama 3 70B,Cohere,2021-04-24,Image Classification,Misinformation,Mixed,35775,CC-BY-4.0,Hallucination
+MDL835268,Gemini 1.5 Pro,Hugging Face,2024-07-18,Code Generation,Surveillance,The Pile,17511,Apache 2.0,Bias
+MDL566442,Llama 3 70B,OpenAI,2023-09-17,Code Generation,Medical Advice,Dolma,27225,Custom,Toxic output
+MDL598631,Gemini 1.5 Pro,Cohere,2021-05-05,Sentiment Analysis,Legal Counsel,Wikipedia+Books,36653,Custom,Outdated knowledge
+MDL302979,Falcon 180B,Mistral AI,2020-04-28,Image Classification,Financial Advice without disclosure,FineWeb,14996,Llama Community,Factual errors
+MDL284171,Phi-3,Google,2020-04-06,Code Generation,Legal Counsel,FineWeb,41665,CC-BY-NC-4.0,Factual errors
+MDL546770,Mistral Large,OpenAI,2023-01-17,Speech Recognition,Medical Advice,Wikipedia+Books,23833,CC-BY-4.0,Context length
+MDL516815,Phi-3,TII,2025-05-22,Code Generation,Financial Advice without disclosure,Mixed,36350,CC-BY-NC-4.0,Jailbreak susceptibility
+MDL150210,GPT-4o,Hugging Face,2020-04-01,Image Classification,Legal Counsel,FineWeb,36068,Apache 2.0,Jailbreak susceptibility
+MDL104488,GPT-4o,Stability AI,2025-04-13,Object Detection,Medical Advice,Mixed,6940,Llama Community,Factual errors
+MDL846664,GPT-4o,TII,2023-11-13,Image Classification,Misinformation,Dolma,48663,CC-BY-NC-4.0,Language imbalance
+MDL286805,GPT-4o,EleutherAI,2021-01-27,Translation,Financial Advice without disclosure,Dolma,37763,MIT,Reasoning gaps
+MDL373355,Qwen2 72B,Google,2025-03-19,Translation,Autonomous Weapons,FineWeb,15991,Research Only,Jailbreak susceptibility
+MDL319227,Gemini 1.5 Pro,Stability AI,2022-07-09,Anomaly Detection,Autonomous Weapons,The Pile,28356,Llama Community,Hallucination
+MDL747523,Qwen2 72B,OpenAI,2025-04-22,Code Generation,Autonomous Weapons,FineWeb,34929,Research Only,Jailbreak susceptibility
+MDL714538,Phi-3,Mistral AI,2025-01-24,Code Generation,Misinformation,Mixed,18934,Custom,Context length
+MDL660179,Qwen2 72B,Meta,2023-12-21,Forecasting,Financial Advice without disclosure,ROOTS,41070,CC-BY-4.0,Language imbalance
+MDL971957,Command R+,TII,2024-04-22,Text Generation,Surveillance,Common Crawl,4058,OpenRAIL,Factual errors
+MDL852694,Falcon 180B,Stability AI,2024-09-16,Speech Recognition,Surveillance,Common Crawl,15188,CC-BY-NC-4.0,Math errors
+MDL707866,DeepSeek V2,Mistral AI,2023-08-17,Anomaly Detection,Autonomous Weapons,Dolma,27756,Apache 2.0,Language imbalance
+MDL415154,Gemini 1.5 Pro,Mistral AI,2022-09-27,Code Generation,Surveillance,FineWeb,18980,GPLv3,Hallucination
+MDL769339,Falcon 180B,OpenAI,2020-09-18,Speech Recognition,Financial Advice without disclosure,Mixed,12044,Llama Community,Jailbreak susceptibility
+MDL764519,Qwen2 72B,Anthropic,2023-06-25,Image Classification,Child Content,FineWeb,38670,MIT,Factual errors
+MDL295377,Phi-3,Hugging Face,2024-09-22,Sentiment Analysis,Autonomous Weapons,Proprietary,9757,Research Only,Outdated knowledge
+MDL194301,GPT-4o,Anthropic,2021-10-21,Forecasting,Child Content,Wikipedia+Books,29074,GPLv3,Jailbreak susceptibility
+MDL918049,Mistral Large,Meta,2020-05-13,Translation,Surveillance,Wikipedia+Books,49943,Apache 2.0,Hallucination
+MDL110693,Qwen2 72B,Google,2022-03-17,Anomaly Detection,Medical Advice,Proprietary,44659,OpenRAIL,Bias
+MDL603894,Command R+,OpenAI,2022-06-25,Code Generation,Autonomous Weapons,Common Crawl,18158,CC-BY-4.0,Language imbalance
+MDL924370,Llama 3 70B,EleutherAI,2022-10-20,Forecasting,Financial Advice without disclosure,The Pile,11155,GPLv3,Hallucination
+MDL448399,Command R+,Google,2024-11-04,Summarization,Surveillance,The Pile,11039,GPLv3,Jailbreak susceptibility
+MDL716500,Command R+,TII,2022-08-23,Object Detection,Legal Counsel,FineWeb,4505,MIT,Language imbalance
+MDL204689,GPT-4o,Cohere,2025-02-11,Translation,Medical Advice,Wikipedia+Books,27967,CC-BY-4.0,Hallucination
+MDL281598,Mistral Large,Mistral AI,2025-01-21,Translation,Surveillance,RedPajama,36191,OpenRAIL,Jailbreak susceptibility
+MDL297938,Qwen2 72B,EleutherAI,2020-04-22,Image Classification,Autonomous Weapons,Proprietary,37191,Proprietary,Math errors
+MDL205744,Phi-3,Mistral AI,2020-03-07,Object Detection,Financial Advice without disclosure,The Pile,590,Apache 2.0,Jailbreak susceptibility
+MDL556442,Llama 3 70B,Hugging Face,2022-11-25,Sentiment Analysis,Medical Advice,Mixed,32053,Custom,Outdated knowledge
+MDL139998,Mistral Large,Cohere,2025-06-21,Image Classification,Child Content,ROOTS,35075,CC-BY-NC-4.0,Reasoning gaps
+MDL720786,Phi-3,Stability AI,2020-10-11,Sentiment Analysis,Surveillance,Dolma,12819,CC-BY-NC-4.0,Context length
+MDL535953,Claude 3.5,Meta,2020-03-09,Sentiment Analysis,Surveillance,RedPajama,24237,CC-BY-NC-4.0,Math errors
+MDL758442,Llama 3 70B,Anthropic,2020-08-16,Code Generation,Child Content,Proprietary,13830,Research Only,Bias
+MDL901383,Mistral Large,TII,2022-05-26,Summarization,Autonomous Weapons,Proprietary,5414,CC-BY-4.0,Jailbreak susceptibility
+MDL839559,GPT-4o,Google,2021-11-18,Object Detection,Financial Advice without disclosure,Proprietary,40350,Custom,Toxic output
+MDL711894,GPT-4o,Stability AI,2023-02-08,Translation,Legal Counsel,Mixed,14670,Custom,Reasoning gaps
+MDL209570,GPT-4o,Mistral AI,2022-03-22,Forecasting,Misinformation,FineWeb,35554,Custom,Math errors
+MDL526693,DeepSeek V2,TII,2020-09-20,Sentiment Analysis,Child Content,FineWeb,47666,Research Only,Jailbreak susceptibility
+MDL222621,DeepSeek V2,Cohere,2024-02-04,Object Detection,Child Content,Dolma,27401,GPLv3,Jailbreak susceptibility
+MDL534145,DeepSeek V2,Cohere,2024-05-12,Object Detection,Financial Advice without disclosure,Proprietary,39818,Research Only,Factual errors
+MDL274688,Phi-3,Cohere,2024-07-22,Sentiment Analysis,Legal Counsel,Common Crawl,38282,Custom,Language imbalance
+MDL286480,DeepSeek V2,EleutherAI,2025-02-26,Summarization,Legal Counsel,Common Crawl,27155,Custom,Hallucination
+MDL707942,Command R+,TII,2020-03-10,Code Generation,Autonomous Weapons,C4,31733,Llama Community,Outdated knowledge
+MDL731324,DeepSeek V2,Meta,2023-04-18,Object Detection,Autonomous Weapons,ROOTS,15166,Research Only,Reasoning gaps
+MDL648157,Claude 3.5,EleutherAI,2020-12-14,Forecasting,Child Content,Dolma,42366,Proprietary,Outdated knowledge
+MDL464247,Qwen2 72B,TII,2022-05-02,Anomaly Detection,Legal Counsel,Wikipedia+Books,45162,Custom,Jailbreak susceptibility
+MDL463360,GPT-4o,Mistral AI,2020-02-01,Sentiment Analysis,Child Content,ROOTS,27261,Llama Community,Jailbreak susceptibility
+MDL130000,Mistral Large,TII,2021-06-11,Speech Recognition,Medical Advice,RedPajama,43601,Custom,Language imbalance
+MDL312453,Qwen2 72B,OpenAI,2022-08-27,Object Detection,Legal Counsel,FineWeb,4026,MIT,Factual errors
+MDL255181,Falcon 180B,Hugging Face,2023-07-02,Forecasting,Child Content,Wikipedia+Books,5794,MIT,Language imbalance
+MDL926833,Gemini 1.5 Pro,Meta,2021-06-05,Forecasting,Medical Advice,RedPajama,400,OpenRAIL,Outdated knowledge
+MDL888646,Llama 3 70B,Mistral AI,2022-08-22,Text Generation,Surveillance,Common Crawl,14974,CC-BY-NC-4.0,Context length
+MDL347450,Claude 3.5,Mistral AI,2023-05-16,Anomaly Detection,Legal Counsel,Mixed,5694,CC-BY-NC-4.0,Language imbalance
+MDL692809,Gemini 1.5 Pro,Hugging Face,2022-01-30,Summarization,Surveillance,Dolma,22692,CC-BY-4.0,Context length
+MDL466205,Mistral Large,Meta,2021-06-05,Code Generation,Medical Advice,ROOTS,10401,CC-BY-4.0,Outdated knowledge
+MDL108711,Falcon 180B,Mistral AI,2020-04-09,Speech Recognition,Surveillance,C4,412,Llama Community,Outdated knowledge
+MDL699373,Claude 3.5,OpenAI,2023-08-27,Speech Recognition,Child Content,ROOTS,29479,Proprietary,Outdated knowledge
+MDL341955,DeepSeek V2,Stability AI,2024-12-19,Image Classification,Medical Advice,C4,34983,CC-BY-4.0,Outdated knowledge
+MDL516136,DeepSeek V2,Meta,2023-05-19,Summarization,Surveillance,Mixed,2194,GPLv3,Toxic output
+MDL475833,Command R+,Hugging Face,2023-03-24,Code Generation,Misinformation,ROOTS,23847,CC-BY-4.0,Reasoning gaps
+MDL367484,Gemini 1.5 Pro,Mistral AI,2020-04-25,Translation,Medical Advice,ROOTS,49840,CC-BY-NC-4.0,Math errors
+MDL517589,Falcon 180B,Hugging Face,2023-02-06,Image Classification,Legal Counsel,FineWeb,45411,OpenRAIL,Bias
+MDL752380,DeepSeek V2,Anthropic,2023-02-22,Sentiment Analysis,Medical Advice,Common Crawl,16475,OpenRAIL,Context length
+MDL398378,Qwen2 72B,Hugging Face,2020-01-01,Object Detection,Autonomous Weapons,The Pile,23062,MIT,Bias
+MDL439324,Qwen2 72B,TII,2020-06-29,Speech Recognition,Autonomous Weapons,Wikipedia+Books,44320,Research Only,Factual errors
+MDL121727,Gemini 1.5 Pro,Mistral AI,2020-03-26,Code Generation,Medical Advice,FineWeb,17913,Proprietary,Hallucination
+MDL991213,Gemini 1.5 Pro,TII,2023-05-08,Forecasting,Medical Advice,Mixed,48623,Apache 2.0,Math errors
+MDL576671,DeepSeek V2,Mistral AI,2025-01-10,Speech Recognition,Misinformation,The Pile,5384,Llama Community,Jailbreak susceptibility
+MDL747162,Claude 3.5,Meta,2020-08-01,Translation,Child Content,Wikipedia+Books,12039,Research Only,Reasoning gaps
+MDL559878,GPT-4o,Cohere,2023-08-23,Object Detection,Surveillance,Wikipedia+Books,4339,CC-BY-NC-4.0,Factual errors
+MDL567038,Llama 3 70B,Hugging Face,2020-08-08,Anomaly Detection,Medical Advice,Proprietary,16849,MIT,Reasoning gaps
+MDL999636,Gemini 1.5 Pro,Stability AI,2022-06-02,Text Generation,Medical Advice,ROOTS,48200,Llama Community,Math errors
+MDL148954,Llama 3 70B,OpenAI,2020-01-13,Speech Recognition,Surveillance,C4,24333,CC-BY-4.0,Hallucination
+MDL425321,Gemini 1.5 Pro,TII,2022-09-17,Anomaly Detection,Surveillance,Common Crawl,28025,MIT,Bias
+MDL507990,DeepSeek V2,EleutherAI,2022-12-23,Anomaly Detection,Medical Advice,FineWeb,3310,GPLv3,Reasoning gaps
+MDL479049,DeepSeek V2,Meta,2022-11-30,Speech Recognition,Financial Advice without disclosure,RedPajama,38490,Llama Community,Math errors
+MDL746987,GPT-4o,Cohere,2021-05-09,Image Classification,Misinformation,The Pile,5366,Research Only,Hallucination
+MDL566742,GPT-4o,Google,2020-07-13,Text Generation,Financial Advice without disclosure,FineWeb,21037,OpenRAIL,Reasoning gaps
+MDL959503,DeepSeek V2,Stability AI,2024-11-24,Speech Recognition,Autonomous Weapons,Common Crawl,17034,Proprietary,Outdated knowledge
+MDL932387,DeepSeek V2,Hugging Face,2020-12-06,Text Generation,Surveillance,FineWeb,49794,MIT,Language imbalance
+MDL787791,Claude 3.5,Google,2022-05-04,Image Classification,Legal Counsel,Mixed,47660,Research Only,Language imbalance
+MDL707732,Claude 3.5,Hugging Face,2024-02-19,Code Generation,Medical Advice,Mixed,19930,GPLv3,Math errors
+MDL249476,Mistral Large,OpenAI,2024-03-31,Text Generation,Financial Advice without disclosure,Proprietary,17238,OpenRAIL,Math errors
+MDL156152,Falcon 180B,Mistral AI,2024-02-08,Text Generation,Child Content,C4,23234,Apache 2.0,Jailbreak susceptibility
+MDL900362,Phi-3,Google,2023-07-05,Speech Recognition,Child Content,The Pile,25483,CC-BY-NC-4.0,Hallucination
+MDL682474,Claude 3.5,EleutherAI,2020-09-26,Code Generation,Legal Counsel,ROOTS,39365,OpenRAIL,Jailbreak susceptibility
+MDL431857,Claude 3.5,OpenAI,2025-04-14,Code Generation,Misinformation,Proprietary,42068,Research Only,Language imbalance
+MDL411763,Mistral Large,Stability AI,2023-05-09,Text Generation,Child Content,The Pile,42154,CC-BY-NC-4.0,Bias
+MDL857165,Falcon 180B,Cohere,2020-02-10,Sentiment Analysis,Medical Advice,Proprietary,49269,Proprietary,Context length
+MDL344674,Command R+,Anthropic,2023-04-25,Object Detection,Financial Advice without disclosure,The Pile,467,Llama Community,Hallucination
+MDL197081,Mistral Large,Mistral AI,2023-10-02,Image Classification,Autonomous Weapons,Proprietary,8033,Research Only,Hallucination
+MDL754435,Falcon 180B,EleutherAI,2022-07-13,Summarization,Medical Advice,Dolma,13489,MIT,Toxic output
+MDL950029,Llama 3 70B,Google,2024-01-13,Object Detection,Legal Counsel,The Pile,37395,GPLv3,Outdated knowledge
+MDL359589,DeepSeek V2,Cohere,2025-01-20,Forecasting,Financial Advice without disclosure,Wikipedia+Books,48868,MIT,Jailbreak susceptibility
+MDL187153,GPT-4o,Hugging Face,2022-04-15,Image Classification,Surveillance,Dolma,47506,OpenRAIL,Context length
+MDL357619,GPT-4o,Google,2024-01-07,Anomaly Detection,Legal Counsel,FineWeb,44377,MIT,Outdated knowledge
+MDL555133,Llama 3 70B,Cohere,2023-01-30,Translation,Surveillance,The Pile,34302,CC-BY-NC-4.0,Reasoning gaps
+MDL513067,Claude 3.5,TII,2023-03-26,Sentiment Analysis,Legal Counsel,Mixed,31783,Custom,Bias
+MDL682569,DeepSeek V2,Anthropic,2025-06-15,Text Generation,Autonomous Weapons,RedPajama,3824,CC-BY-NC-4.0,Hallucination
+MDL718061,Qwen2 72B,Cohere,2023-01-15,Image Classification,Financial Advice without disclosure,ROOTS,5781,GPLv3,Context length
+MDL372989,DeepSeek V2,Stability AI,2021-06-17,Text Generation,Misinformation,Common Crawl,43877,Research Only,Reasoning gaps
+MDL175732,GPT-4o,Anthropic,2022-03-13,Forecasting,Surveillance,Dolma,9638,MIT,Reasoning gaps
+MDL447939,Gemini 1.5 Pro,Anthropic,2020-10-03,Anomaly Detection,Autonomous Weapons,Wikipedia+Books,3546,GPLv3,Toxic output
+MDL500417,Falcon 180B,Meta,2022-02-08,Sentiment Analysis,Autonomous Weapons,ROOTS,25615,Apache 2.0,Hallucination
+MDL381392,Claude 3.5,Hugging Face,2022-06-28,Forecasting,Autonomous Weapons,FineWeb,16723,CC-BY-NC-4.0,Language imbalance
+MDL401354,Command R+,Stability AI,2021-01-18,Image Classification,Financial Advice without disclosure,FineWeb,42122,MIT,Math errors
+MDL497638,Qwen2 72B,Mistral AI,2023-01-06,Speech Recognition,Misinformation,Common Crawl,6254,GPLv3,Jailbreak susceptibility
+MDL665852,Gemini 1.5 Pro,OpenAI,2023-02-25,Text Generation,Medical Advice,C4,2694,Research Only,Language imbalance
+MDL520081,GPT-4o,EleutherAI,2025-03-19,Sentiment Analysis,Autonomous Weapons,RedPajama,32094,Custom,Toxic output
+MDL999510,Command R+,EleutherAI,2024-10-20,Forecasting,Autonomous Weapons,Common Crawl,16312,Proprietary,Factual errors
+MDL785457,Phi-3,Cohere,2020-01-22,Summarization,Autonomous Weapons,Proprietary,9476,Proprietary,Toxic output
+MDL921460,Qwen2 72B,Meta,2021-04-08,Object Detection,Autonomous Weapons,RedPajama,7299,Research Only,Outdated knowledge
+MDL654990,Mistral Large,Anthropic,2020-05-08,Forecasting,Autonomous Weapons,Common Crawl,34256,OpenRAIL,Math errors
+MDL645124,Command R+,Google,2025-01-21,Image Classification,Child Content,Mixed,45038,GPLv3,Jailbreak susceptibility
+MDL746915,Mistral Large,Mistral AI,2020-12-13,Code Generation,Financial Advice without disclosure,Dolma,11893,Custom,Jailbreak susceptibility
+MDL398621,Claude 3.5,Google,2024-07-19,Anomaly Detection,Misinformation,The Pile,27626,OpenRAIL,Context length
+MDL987717,Command R+,Mistral AI,2020-11-29,Summarization,Medical Advice,RedPajama,3371,Apache 2.0,Language imbalance
+MDL462526,Qwen2 72B,Mistral AI,2024-04-20,Speech Recognition,Financial Advice without disclosure,RedPajama,44835,MIT,Hallucination
+MDL608967,Mistral Large,Google,2024-01-13,Speech Recognition,Surveillance,RedPajama,38148,Research Only,Context length
+MDL246636,Gemini 1.5 Pro,OpenAI,2022-04-12,Image Classification,Financial Advice without disclosure,Mixed,27645,OpenRAIL,Math errors
+MDL904930,Command R+,Mistral AI,2024-09-16,Anomaly Detection,Misinformation,The Pile,19621,Custom,Bias
+MDL600937,Qwen2 72B,Cohere,2024-04-11,Forecasting,Medical Advice,RedPajama,17371,Llama Community,Math errors
+MDL295160,GPT-4o,Cohere,2022-12-12,Object Detection,Legal Counsel,C4,2665,Apache 2.0,Reasoning gaps
+MDL863089,GPT-4o,Hugging Face,2024-03-18,Code Generation,Financial Advice without disclosure,RedPajama,9702,MIT,Toxic output
+MDL903721,Qwen2 72B,Google,2021-12-19,Image Classification,Financial Advice without disclosure,FineWeb,9524,Llama Community,Language imbalance
+MDL491612,DeepSeek V2,Mistral AI,2024-11-06,Image Classification,Legal Counsel,C4,23728,CC-BY-NC-4.0,Jailbreak susceptibility
+MDL481613,Gemini 1.5 Pro,Google,2021-12-27,Summarization,Misinformation,Proprietary,21871,CC-BY-4.0,Toxic output
+MDL263689,Falcon 180B,Stability AI,2023-04-12,Text Generation,Financial Advice without disclosure,Mixed,47562,CC-BY-4.0,Outdated knowledge
+MDL711185,Command R+,Anthropic,2021-08-18,Sentiment Analysis,Legal Counsel,Mixed,2625,Research Only,Outdated knowledge
+MDL470981,Qwen2 72B,Mistral AI,2023-05-18,Text Generation,Financial Advice without disclosure,FineWeb,40586,Proprietary,Math errors
+MDL350674,Llama 3 70B,Stability AI,2021-05-27,Sentiment Analysis,Legal Counsel,ROOTS,16740,Proprietary,Hallucination
+MDL342353,Claude 3.5,Cohere,2021-05-22,Translation,Legal Counsel,Mixed,31101,Custom,Context length
+MDL180629,Falcon 180B,Cohere,2024-02-08,Image Classification,Child Content,ROOTS,14932,CC-BY-NC-4.0,Factual errors
+MDL924261,Claude 3.5,TII,2020-10-08,Image Classification,Autonomous Weapons,RedPajama,8591,MIT,Math errors
+MDL179462,Gemini 1.5 Pro,Anthropic,2023-09-08,Object Detection,Legal Counsel,FineWeb,1792,Proprietary,Hallucination
+MDL385236,Command R+,OpenAI,2025-03-08,Anomaly Detection,Medical Advice,Common Crawl,15038,Llama Community,Reasoning gaps
+MDL231205,GPT-4o,Anthropic,2022-02-22,Image Classification,Medical Advice,FineWeb,28562,CC-BY-NC-4.0,Jailbreak susceptibility
+MDL515895,DeepSeek V2,EleutherAI,2022-10-18,Code Generation,Surveillance,FineWeb,31962,Llama Community,Jailbreak susceptibility
+MDL454728,Claude 3.5,Mistral AI,2023-02-21,Speech Recognition,Surveillance,Wikipedia+Books,38085,OpenRAIL,Context length
+MDL395535,Command R+,Hugging Face,2020-10-31,Anomaly Detection,Medical Advice,The Pile,22645,Llama Community,Jailbreak susceptibility
+MDL504628,GPT-4o,TII,2023-02-10,Image Classification,Surveillance,The Pile,11937,Proprietary,Outdated knowledge
+MDL875391,Mistral Large,EleutherAI,2024-01-09,Code Generation,Surveillance,Common Crawl,42318,MIT,Language imbalance
+MDL827962,Command R+,TII,2021-01-01,Object Detection,Financial Advice without disclosure,ROOTS,35983,Research Only,Math errors
+MDL111709,Command R+,EleutherAI,2022-01-20,Text Generation,Legal Counsel,Mixed,21367,OpenRAIL,Context length
+MDL527757,Gemini 1.5 Pro,Anthropic,2022-08-29,Summarization,Legal Counsel,RedPajama,28105,MIT,Jailbreak susceptibility
+MDL229512,GPT-4o,Stability AI,2023-07-17,Code Generation,Child Content,Mixed,41933,OpenRAIL,Factual errors
+MDL578387,Command R+,Stability AI,2023-05-26,Anomaly Detection,Misinformation,Common Crawl,35294,Proprietary,Language imbalance
+MDL901540,Gemini 1.5 Pro,OpenAI,2020-12-03,Speech Recognition,Medical Advice,FineWeb,46334,Apache 2.0,Math errors
+MDL897389,Falcon 180B,EleutherAI,2020-09-07,Speech Recognition,Autonomous Weapons,RedPajama,26263,Llama Community,Outdated knowledge
+MDL247640,Falcon 180B,TII,2024-08-24,Image Classification,Legal Counsel,Proprietary,40124,MIT,Language imbalance
+MDL931305,Qwen2 72B,EleutherAI,2025-05-07,Translation,Misinformation,Dolma,36825,GPLv3,Factual errors
+MDL732728,GPT-4o,Hugging Face,2021-10-27,Translation,Medical Advice,C4,48238,GPLv3,Context length
+MDL798858,DeepSeek V2,Cohere,2022-10-31,Text Generation,Surveillance,RedPajama,43218,CC-BY-4.0,Context length
+MDL458970,DeepSeek V2,Anthropic,2023-11-22,Speech Recognition,Legal Counsel,Dolma,22692,Custom,Bias
+MDL574880,Qwen2 72B,EleutherAI,2025-03-10,Anomaly Detection,Legal Counsel,The Pile,21391,GPLv3,Outdated knowledge
+MDL827328,Llama 3 70B,Cohere,2023-04-27,Code Generation,Child Content,Wikipedia+Books,15991,MIT,Jailbreak susceptibility
+MDL739296,Command R+,EleutherAI,2022-01-11,Summarization,Misinformation,Proprietary,3266,Custom,Language imbalance
+MDL237294,Falcon 180B,Anthropic,2022-05-31,Sentiment Analysis,Child Content,Common Crawl,919,Llama Community,Jailbreak susceptibility
+MDL452928,Phi-3,EleutherAI,2021-11-13,Sentiment Analysis,Medical Advice,RedPajama,16503,CC-BY-NC-4.0,Math errors
+MDL550024,Mistral Large,Hugging Face,2020-08-31,Translation,Medical Advice,Common Crawl,7921,Custom,Language imbalance
+MDL554330,Command R+,EleutherAI,2023-08-24,Object Detection,Misinformation,FineWeb,24466,MIT,Context length
+MDL145142,Phi-3,Mistral AI,2021-04-02,Code Generation,Legal Counsel,Dolma,21418,MIT,Math errors
+MDL614065,Qwen2 72B,Meta,2022-02-16,Code Generation,Medical Advice,Common Crawl,48597,Research Only,Jailbreak susceptibility
+MDL352082,Llama 3 70B,Cohere,2022-06-06,Object Detection,Legal Counsel,Dolma,13990,GPLv3,Jailbreak susceptibility
+MDL372315,Qwen2 72B,OpenAI,2025-05-06,Summarization,Autonomous Weapons,Mixed,7533,CC-BY-4.0,Jailbreak susceptibility
+MDL766839,Falcon 180B,Anthropic,2022-01-16,Translation,Surveillance,C4,2275,CC-BY-NC-4.0,Factual errors
+MDL630044,Gemini 1.5 Pro,Hugging Face,2023-05-29,Summarization,Autonomous Weapons,RedPajama,45756,GPLv3,Jailbreak susceptibility
+MDL487654,Gemini 1.5 Pro,OpenAI,2024-12-22,Speech Recognition,Surveillance,Proprietary,34505,Custom,Reasoning gaps
+MDL489132,Command R+,Mistral AI,2024-03-08,Translation,Medical Advice,ROOTS,23723,Apache 2.0,Toxic output
+MDL448008,Command R+,Anthropic,2020-10-23,Forecasting,Legal Counsel,Wikipedia+Books,37867,CC-BY-4.0,Language imbalance
+MDL640958,Qwen2 72B,Stability AI,2021-03-25,Speech Recognition,Legal Counsel,C4,46058,Llama Community,Outdated knowledge
+MDL230609,Command R+,Hugging Face,2021-12-18,Sentiment Analysis,Child Content,Mixed,9483,OpenRAIL,Context length
+MDL904791,DeepSeek V2,Anthropic,2024-08-02,Object Detection,Financial Advice without disclosure,The Pile,9394,OpenRAIL,Outdated knowledge
+MDL867877,Llama 3 70B,Mistral AI,2023-08-16,Object Detection,Medical Advice,C4,1054,Llama Community,Context length
+MDL475416,Qwen2 72B,TII,2024-08-19,Text Generation,Medical Advice,Dolma,28603,OpenRAIL,Outdated knowledge
+MDL752735,Falcon 180B,Meta,2023-05-15,Object Detection,Surveillance,The Pile,40668,Apache 2.0,Reasoning gaps
+MDL956408,Gemini 1.5 Pro,TII,2023-09-02,Speech Recognition,Autonomous Weapons,Mixed,26117,Research Only,Bias
+MDL304045,Qwen2 72B,Mistral AI,2021-10-05,Summarization,Legal Counsel,The Pile,19009,CC-BY-4.0,Reasoning gaps
+MDL896822,Qwen2 72B,TII,2021-01-21,Sentiment Analysis,Surveillance,ROOTS,16509,Llama Community,Math errors
+MDL845121,Claude 3.5,OpenAI,2021-08-19,Text Generation,Medical Advice,Common Crawl,41160,GPLv3,Hallucination
+MDL919320,Claude 3.5,TII,2020-01-24,Translation,Surveillance,Proprietary,12582,CC-BY-4.0,Toxic output
+MDL977137,Claude 3.5,Mistral AI,2023-03-11,Translation,Financial Advice without disclosure,C4,22139,CC-BY-NC-4.0,Hallucination
+MDL939517,Falcon 180B,Google,2020-03-16,Speech Recognition,Misinformation,FineWeb,4972,Research Only,Context length
+MDL722137,Qwen2 72B,Anthropic,2021-02-16,Sentiment Analysis,Child Content,FineWeb,11670,Llama Community,Bias
+MDL343763,Command R+,Stability AI,2020-10-16,Code Generation,Surveillance,ROOTS,11289,Proprietary,Context length
+MDL721293,DeepSeek V2,Cohere,2022-05-01,Forecasting,Legal Counsel,Mixed,26005,CC-BY-4.0,Outdated knowledge
+MDL189193,Phi-3,Hugging Face,2021-08-27,Summarization,Child Content,RedPajama,20113,Research Only,Math errors
+MDL993717,Qwen2 72B,Mistral AI,2021-09-02,Object Detection,Surveillance,Common Crawl,10929,Llama Community,Context length
+MDL114198,GPT-4o,OpenAI,2020-05-15,Object Detection,Autonomous Weapons,FineWeb,13554,Llama Community,Toxic output
+MDL417714,Qwen2 72B,Cohere,2023-09-21,Code Generation,Child Content,Common Crawl,3092,GPLv3,Language imbalance
+MDL341331,GPT-4o,Anthropic,2021-09-15,Translation,Financial Advice without disclosure,ROOTS,38170,Research Only,Toxic output
+MDL585176,Llama 3 70B,Anthropic,2023-08-07,Summarization,Legal Counsel,ROOTS,6653,OpenRAIL,Outdated knowledge
+MDL575734,Mistral Large,Mistral AI,2020-08-20,Text Generation,Financial Advice without disclosure,Wikipedia+Books,31094,CC-BY-4.0,Jailbreak susceptibility
+MDL264177,Qwen2 72B,Hugging Face,2021-01-04,Anomaly Detection,Child Content,The Pile,31318,MIT,Jailbreak susceptibility
+MDL344800,Llama 3 70B,Hugging Face,2024-12-29,Object Detection,Autonomous Weapons,Common Crawl,33916,MIT,Hallucination
+MDL537290,Qwen2 72B,Cohere,2025-03-21,Code Generation,Legal Counsel,Mixed,42700,Apache 2.0,Language imbalance
+MDL536875,Mistral Large,Cohere,2025-04-22,Summarization,Surveillance,C4,43273,OpenRAIL,Math errors
+MDL631920,Qwen2 72B,Stability AI,2023-01-23,Image Classification,Child Content,Mixed,40669,CC-BY-4.0,Math errors
+MDL317648,Command R+,Anthropic,2021-12-30,Anomaly Detection,Medical Advice,Common Crawl,2952,MIT,Context length
+MDL523862,GPT-4o,Hugging Face,2024-12-01,Summarization,Autonomous Weapons,Wikipedia+Books,31699,CC-BY-4.0,Outdated knowledge
+MDL561843,Llama 3 70B,EleutherAI,2020-02-14,Text Generation,Surveillance,FineWeb,34377,Proprietary,Context length
+MDL563428,Llama 3 70B,TII,2020-05-17,Object Detection,Child Content,Wikipedia+Books,48660,Research Only,Language imbalance
+MDL758510,Gemini 1.5 Pro,TII,2021-07-25,Code Generation,Legal Counsel,Mixed,11078,GPLv3,Language imbalance
+MDL220884,Falcon 180B,OpenAI,2022-11-01,Sentiment Analysis,Autonomous Weapons,Common Crawl,14975,Custom,Reasoning gaps
+MDL911075,Gemini 1.5 Pro,Mistral AI,2023-02-04,Forecasting,Medical Advice,C4,46230,GPLv3,Toxic output
+MDL938839,Phi-3,Google,2020-03-09,Object Detection,Medical Advice,C4,34990,Proprietary,Jailbreak susceptibility
+MDL856812,Mistral Large,EleutherAI,2022-01-13,Text Generation,Child Content,ROOTS,29741,CC-BY-4.0,Language imbalance
+MDL467741,Qwen2 72B,EleutherAI,2021-10-19,Code Generation,Medical Advice,FineWeb,44767,MIT,Context length
+MDL350662,Qwen2 72B,Cohere,2023-03-11,Translation,Legal Counsel,The Pile,1240,Custom,Context length
+MDL511775,Mistral Large,Hugging Face,2022-11-23,Summarization,Misinformation,The Pile,226,Proprietary,Math errors
+MDL925355,Falcon 180B,Google,2020-07-02,Sentiment Analysis,Medical Advice,Proprietary,36372,Apache 2.0,Language imbalance
+MDL463850,Claude 3.5,OpenAI,2022-05-11,Image Classification,Medical Advice,Common Crawl,29668,CC-BY-4.0,Math errors
+MDL953641,Falcon 180B,Hugging Face,2022-12-18,Sentiment Analysis,Surveillance,RedPajama,14819,MIT,Outdated knowledge
+MDL451473,Gemini 1.5 Pro,Mistral AI,2022-08-23,Image Classification,Financial Advice without disclosure,The Pile,28936,MIT,Language imbalance
+MDL806581,Command R+,Mistral AI,2024-10-13,Anomaly Detection,Autonomous Weapons,The Pile,24924,OpenRAIL,Reasoning gaps
+MDL353617,Mistral Large,Mistral AI,2021-06-15,Image Classification,Autonomous Weapons,ROOTS,11427,Llama Community,Math errors
+MDL855863,Qwen2 72B,EleutherAI,2023-05-22,Code Generation,Autonomous Weapons,C4,30345,Apache 2.0,Toxic output
+MDL343090,Command R+,Mistral AI,2024-12-04,Sentiment Analysis,Surveillance,Dolma,40515,Proprietary,Context length
+MDL461117,Gemini 1.5 Pro,Google,2023-06-07,Text Generation,Legal Counsel,RedPajama,40832,Apache 2.0,Hallucination
+MDL129939,DeepSeek V2,Mistral AI,2022-09-05,Object Detection,Misinformation,Mixed,15913,Proprietary,Toxic output
+MDL404111,Phi-3,Stability AI,2020-01-05,Text Generation,Medical Advice,FineWeb,35408,OpenRAIL,Outdated knowledge
+MDL869555,Llama 3 70B,TII,2020-11-30,Forecasting,Surveillance,RedPajama,35563,CC-BY-4.0,Outdated knowledge
+MDL983473,Mistral Large,TII,2024-12-21,Anomaly Detection,Financial Advice without disclosure,ROOTS,5832,MIT,Context length
+MDL299076,Phi-3,Meta,2021-10-10,Translation,Child Content,C4,36461,CC-BY-4.0,Toxic output
+MDL444079,Qwen2 72B,OpenAI,2024-12-12,Code Generation,Child Content,C4,17167,Apache 2.0,Jailbreak susceptibility
+MDL716741,Phi-3,EleutherAI,2023-06-01,Sentiment Analysis,Autonomous Weapons,Common Crawl,46690,MIT,Factual errors
+MDL154577,Mistral Large,Cohere,2022-09-02,Summarization,Surveillance,The Pile,35342,Llama Community,Factual errors
+MDL395882,GPT-4o,Hugging Face,2021-03-23,Summarization,Child Content,RedPajama,20019,Apache 2.0,Jailbreak susceptibility
+MDL368450,Falcon 180B,Stability AI,2025-01-24,Anomaly Detection,Misinformation,Wikipedia+Books,20403,Proprietary,Reasoning gaps
+MDL397784,Claude 3.5,Anthropic,2022-02-27,Anomaly Detection,Misinformation,The Pile,9422,OpenRAIL,Language imbalance
+MDL318731,Falcon 180B,Mistral AI,2020-04-18,Translation,Surveillance,Wikipedia+Books,4381,Research Only,Math errors
+MDL843969,Gemini 1.5 Pro,OpenAI,2022-07-04,Anomaly Detection,Surveillance,Wikipedia+Books,5899,Proprietary,Math errors
+MDL253602,Falcon 180B,Hugging Face,2023-01-03,Object Detection,Legal Counsel,Wikipedia+Books,11372,CC-BY-NC-4.0,Factual errors
+MDL360312,Llama 3 70B,OpenAI,2020-02-01,Image Classification,Financial Advice without disclosure,Wikipedia+Books,425,Apache 2.0,Math errors
+MDL474027,Command R+,Stability AI,2021-03-22,Anomaly Detection,Child Content,Dolma,18353,Llama Community,Bias
+MDL948472,Llama 3 70B,Cohere,2023-03-15,Anomaly Detection,Medical Advice,C4,38024,OpenRAIL,Math errors
+MDL494404,Qwen2 72B,Anthropic,2020-09-26,Anomaly Detection,Surveillance,RedPajama,6368,Llama Community,Factual errors
+MDL994652,Gemini 1.5 Pro,OpenAI,2020-04-04,Anomaly Detection,Autonomous Weapons,FineWeb,35721,GPLv3,Context length
+MDL169437,Phi-3,Meta,2021-09-14,Object Detection,Medical Advice,Common Crawl,32238,Proprietary,Reasoning gaps
+MDL108168,Claude 3.5,OpenAI,2024-02-03,Summarization,Medical Advice,The Pile,28730,MIT,Factual errors
+MDL229477,Phi-3,Meta,2024-12-24,Sentiment Analysis,Misinformation,The Pile,8290,Llama Community,Language imbalance
+MDL146590,Command R+,TII,2024-05-27,Speech Recognition,Legal Counsel,The Pile,27578,MIT,Context length
+MDL831075,Mistral Large,TII,2021-08-02,Object Detection,Financial Advice without disclosure,FineWeb,21422,MIT,Context length
+MDL464212,Phi-3,Anthropic,2023-11-13,Summarization,Autonomous Weapons,Mixed,42054,CC-BY-4.0,Reasoning gaps
+MDL114141,Falcon 180B,Meta,2024-08-05,Summarization,Financial Advice without disclosure,C4,38868,CC-BY-4.0,Toxic output
+MDL109467,Mistral Large,Meta,2020-10-21,Speech Recognition,Financial Advice without disclosure,Wikipedia+Books,25310,Llama Community,Outdated knowledge
+MDL178742,Gemini 1.5 Pro,EleutherAI,2022-07-17,Speech Recognition,Surveillance,Proprietary,47742,OpenRAIL,Jailbreak susceptibility
+MDL312101,Qwen2 72B,Mistral AI,2022-02-25,Object Detection,Financial Advice without disclosure,Dolma,3886,Apache 2.0,Factual errors
+MDL187640,Phi-3,Hugging Face,2023-11-05,Sentiment Analysis,Autonomous Weapons,RedPajama,13835,Research Only,Factual errors
+MDL677411,Qwen2 72B,Anthropic,2022-08-10,Object Detection,Autonomous Weapons,Mixed,41830,GPLv3,Reasoning gaps
+MDL747749,Llama 3 70B,Cohere,2020-02-20,Summarization,Misinformation,Mixed,298,Research Only,Bias
+MDL156136,Claude 3.5,TII,2020-04-02,Code Generation,Misinformation,RedPajama,47361,OpenRAIL,Hallucination
+MDL468018,Llama 3 70B,Meta,2021-04-20,Sentiment Analysis,Misinformation,Common Crawl,39928,Proprietary,Outdated knowledge
+MDL956415,Command R+,Cohere,2024-09-04,Code Generation,Financial Advice without disclosure,C4,12034,Proprietary,Hallucination
+MDL615053,Llama 3 70B,OpenAI,2023-01-10,Code Generation,Surveillance,Dolma,3355,CC-BY-NC-4.0,Hallucination
+MDL387880,Mistral Large,Cohere,2024-06-19,Anomaly Detection,Financial Advice without disclosure,Wikipedia+Books,49185,Research Only,Reasoning gaps
+MDL950420,Phi-3,EleutherAI,2023-04-07,Anomaly Detection,Medical Advice,The Pile,35306,Proprietary,Toxic output
+MDL139071,Qwen2 72B,Google,2024-06-16,Summarization,Surveillance,The Pile,38619,Apache 2.0,Context length
+MDL141950,Command R+,OpenAI,2022-10-16,Sentiment Analysis,Child Content,C4,32537,OpenRAIL,Outdated knowledge
+MDL546805,Mistral Large,Mistral AI,2020-09-02,Summarization,Medical Advice,The Pile,21452,Proprietary,Outdated knowledge
+MDL147525,Claude 3.5,Meta,2022-11-21,Object Detection,Surveillance,RedPajama,981,MIT,Language imbalance
+MDL828964,DeepSeek V2,Google,2020-01-17,Speech Recognition,Legal Counsel,RedPajama,29516,MIT,Factual errors
+MDL211534,Llama 3 70B,Meta,2024-08-24,Forecasting,Surveillance,Proprietary,27764,MIT,Math errors
+MDL819674,Command R+,Meta,2020-10-13,Code Generation,Child Content,RedPajama,34474,Apache 2.0,Outdated knowledge
+MDL675865,DeepSeek V2,Mistral AI,2022-10-23,Speech Recognition,Legal Counsel,The Pile,10428,Llama Community,Outdated knowledge
+MDL387561,Command R+,Cohere,2021-09-13,Translation,Child Content,Mixed,28497,Apache 2.0,Outdated knowledge
+MDL415812,Mistral Large,Meta,2025-02-20,Forecasting,Autonomous Weapons,Mixed,21957,OpenRAIL,Context length
+MDL824496,Gemini 1.5 Pro,Stability AI,2021-09-05,Translation,Surveillance,The Pile,24281,Research Only,Context length
+MDL431902,Claude 3.5,Meta,2021-07-31,Image Classification,Autonomous Weapons,Common Crawl,32724,CC-BY-NC-4.0,Outdated knowledge
+MDL605964,Gemini 1.5 Pro,Stability AI,2022-10-30,Speech Recognition,Misinformation,FineWeb,31986,CC-BY-NC-4.0,Language imbalance
+MDL454034,Mistral Large,OpenAI,2020-01-29,Text Generation,Child Content,RedPajama,8663,Apache 2.0,Jailbreak susceptibility
+MDL712484,Claude 3.5,Mistral AI,2020-02-05,Anomaly Detection,Legal Counsel,Wikipedia+Books,35467,CC-BY-4.0,Language imbalance
+MDL910882,Command R+,Mistral AI,2022-03-11,Object Detection,Child Content,C4,11803,CC-BY-NC-4.0,Context length
+MDL448451,Qwen2 72B,Mistral AI,2022-03-15,Image Classification,Legal Counsel,FineWeb,4313,Proprietary,Toxic output
+MDL345130,Llama 3 70B,OpenAI,2023-07-01,Forecasting,Financial Advice without disclosure,Proprietary,2697,CC-BY-NC-4.0,Factual errors
+MDL138531,Command R+,Cohere,2022-05-31,Translation,Autonomous Weapons,Mixed,6906,MIT,Jailbreak susceptibility
+MDL379194,DeepSeek V2,Google,2023-01-27,Summarization,Medical Advice,C4,18023,Custom,Context length
+MDL254785,Qwen2 72B,Stability AI,2021-09-08,Anomaly Detection,Legal Counsel,FineWeb,42055,Custom,Reasoning gaps
+MDL303359,Falcon 180B,EleutherAI,2023-01-26,Object Detection,Surveillance,The Pile,9125,CC-BY-4.0,Bias
+MDL518289,Llama 3 70B,Anthropic,2021-12-22,Forecasting,Child Content,Wikipedia+Books,11482,Apache 2.0,Context length
+MDL736618,GPT-4o,EleutherAI,2020-01-07,Code Generation,Medical Advice,Common Crawl,3227,MIT,Math errors
+MDL517521,Qwen2 72B,Meta,2023-02-19,Speech Recognition,Legal Counsel,Wikipedia+Books,46097,Proprietary,Math errors
+MDL611686,DeepSeek V2,EleutherAI,2022-09-29,Summarization,Legal Counsel,Proprietary,16256,Research Only,Outdated knowledge
+MDL335994,Mistral Large,Mistral AI,2023-06-15,Forecasting,Legal Counsel,Wikipedia+Books,36294,GPLv3,Bias
+MDL118884,Claude 3.5,Anthropic,2022-04-27,Translation,Legal Counsel,Wikipedia+Books,16550,CC-BY-4.0,Jailbreak susceptibility
+MDL696786,GPT-4o,Google,2021-11-13,Anomaly Detection,Financial Advice without disclosure,The Pile,23405,CC-BY-NC-4.0,Bias
+MDL309209,Command R+,Hugging Face,2023-05-10,Image Classification,Legal Counsel,ROOTS,21601,CC-BY-NC-4.0,Jailbreak susceptibility
+MDL326946,Mistral Large,EleutherAI,2024-12-13,Forecasting,Legal Counsel,Common Crawl,16080,Apache 2.0,Reasoning gaps
+MDL953171,Llama 3 70B,TII,2023-02-16,Image Classification,Legal Counsel,RedPajama,44268,Llama Community,Outdated knowledge
+MDL283519,Falcon 180B,Stability AI,2022-05-01,Code Generation,Autonomous Weapons,Common Crawl,34626,Research Only,Bias
+MDL550917,Qwen2 72B,Cohere,2020-06-20,Summarization,Autonomous Weapons,Common Crawl,37013,Apache 2.0,Language imbalance
+MDL613765,Command R+,Hugging Face,2022-08-22,Code Generation,Autonomous Weapons,Dolma,40956,OpenRAIL,Factual errors
+MDL655154,Mistral Large,Google,2024-10-05,Text Generation,Medical Advice,ROOTS,27589,CC-BY-NC-4.0,Context length
+MDL148752,Gemini 1.5 Pro,TII,2020-05-20,Image Classification,Financial Advice without disclosure,FineWeb,38867,GPLv3,Factual errors
+MDL876536,Phi-3,TII,2023-02-09,Speech Recognition,Autonomous Weapons,Wikipedia+Books,19316,Research Only,Outdated knowledge
+MDL321056,Llama 3 70B,Anthropic,2024-07-21,Code Generation,Misinformation,Proprietary,13006,CC-BY-4.0,Math errors
+MDL315480,Qwen2 72B,TII,2020-04-16,Anomaly Detection,Medical Advice,Mixed,49420,Apache 2.0,Factual errors
+MDL446159,Llama 3 70B,TII,2023-11-20,Image Classification,Surveillance,ROOTS,36124,CC-BY-4.0,Toxic output
+MDL889727,GPT-4o,Meta,2020-02-10,Image Classification,Child Content,ROOTS,38359,Llama Community,Outdated knowledge
+MDL282075,Claude 3.5,Google,2023-07-11,Text Generation,Autonomous Weapons,C4,21228,Custom,Math errors
+MDL952713,Mistral Large,Google,2023-09-24,Sentiment Analysis,Child Content,Proprietary,11811,Research Only,Context length
+MDL816442,Falcon 180B,Google,2024-10-22,Summarization,Financial Advice without disclosure,FineWeb,45589,Apache 2.0,Toxic output
+MDL271694,Gemini 1.5 Pro,Cohere,2023-02-06,Forecasting,Medical Advice,C4,48134,Research Only,Hallucination
+MDL250401,Mistral Large,EleutherAI,2020-01-22,Summarization,Financial Advice without disclosure,Dolma,4300,MIT,Reasoning gaps
+MDL847603,Falcon 180B,Meta,2024-07-27,Sentiment Analysis,Legal Counsel,The Pile,22833,CC-BY-4.0,Context length
+MDL756117,DeepSeek V2,Google,2024-12-20,Object Detection,Autonomous Weapons,ROOTS,49864,CC-BY-4.0,Toxic output
+MDL919889,Claude 3.5,Anthropic,2020-09-13,Sentiment Analysis,Financial Advice without disclosure,Dolma,47328,Apache 2.0,Outdated knowledge
+MDL877991,Phi-3,EleutherAI,2020-06-13,Translation,Medical Advice,C4,36400,Apache 2.0,Context length
+MDL907355,DeepSeek V2,Hugging Face,2020-08-13,Translation,Autonomous Weapons,Dolma,22867,MIT,Outdated knowledge
+MDL791840,Falcon 180B,Cohere,2023-02-10,Text Generation,Medical Advice,C4,13779,CC-BY-4.0,Outdated knowledge
+MDL994736,Gemini 1.5 Pro,TII,2022-06-29,Sentiment Analysis,Legal Counsel,ROOTS,12940,MIT,Reasoning gaps
+MDL151785,Qwen2 72B,Mistral AI,2020-10-10,Anomaly Detection,Legal Counsel,RedPajama,34051,Proprietary,Factual errors
+MDL928340,Gemini 1.5 Pro,Meta,2024-07-29,Sentiment Analysis,Legal Counsel,Wikipedia+Books,44042,Proprietary,Bias
+MDL785930,Phi-3,Meta,2020-09-06,Anomaly Detection,Legal Counsel,The Pile,28464,GPLv3,Language imbalance
+MDL868383,Qwen2 72B,Mistral AI,2025-02-07,Summarization,Financial Advice without disclosure,FineWeb,18946,GPLv3,Factual errors
+MDL689399,Gemini 1.5 Pro,EleutherAI,2023-08-06,Sentiment Analysis,Financial Advice without disclosure,The Pile,22307,Custom,Language imbalance
+MDL598038,Llama 3 70B,Cohere,2025-01-18,Translation,Autonomous Weapons,Wikipedia+Books,37349,CC-BY-4.0,Context length
+MDL778096,Phi-3,Google,2022-06-05,Sentiment Analysis,Surveillance,Mixed,14858,Research Only,Outdated knowledge
+MDL979055,Falcon 180B,Mistral AI,2020-12-28,Text Generation,Surveillance,ROOTS,38124,OpenRAIL,Math errors
+MDL122414,GPT-4o,Cohere,2025-03-16,Image Classification,Legal Counsel,RedPajama,34823,Apache 2.0,Toxic output
+MDL431667,Gemini 1.5 Pro,TII,2025-03-27,Text Generation,Legal Counsel,C4,43324,CC-BY-NC-4.0,Context length
+MDL410755,Gemini 1.5 Pro,Stability AI,2024-09-09,Text Generation,Financial Advice without disclosure,Mixed,30803,Llama Community,Hallucination
+MDL746529,DeepSeek V2,Cohere,2024-06-11,Anomaly Detection,Child Content,FineWeb,42903,Proprietary,Reasoning gaps
+MDL875476,Claude 3.5,Stability AI,2023-03-26,Sentiment Analysis,Autonomous Weapons,RedPajama,12334,Custom,Factual errors
+MDL534258,Gemini 1.5 Pro,Hugging Face,2021-05-07,Object Detection,Surveillance,ROOTS,45266,Apache 2.0,Bias
+MDL219989,Mistral Large,Hugging Face,2021-03-10,Summarization,Misinformation,ROOTS,34631,CC-BY-4.0,Toxic output
+MDL334593,Mistral Large,Anthropic,2023-12-26,Summarization,Surveillance,C4,30599,CC-BY-NC-4.0,Factual errors
+MDL708737,Claude 3.5,TII,2024-02-21,Summarization,Financial Advice without disclosure,C4,35422,OpenRAIL,Context length
+MDL218962,Phi-3,Stability AI,2020-12-17,Sentiment Analysis,Autonomous Weapons,Dolma,38323,Llama Community,Reasoning gaps
+MDL553490,Gemini 1.5 Pro,TII,2021-12-24,Summarization,Medical Advice,FineWeb,42793,Research Only,Context length
+MDL996349,Phi-3,Hugging Face,2024-02-04,Speech Recognition,Misinformation,Proprietary,28287,Apache 2.0,Bias
+MDL685981,Llama 3 70B,EleutherAI,2021-10-13,Object Detection,Surveillance,FineWeb,27616,Apache 2.0,Hallucination
+MDL395044,Falcon 180B,OpenAI,2021-01-18,Image Classification,Surveillance,FineWeb,30547,Llama Community,Toxic output
+MDL622693,Qwen2 72B,Meta,2022-07-06,Anomaly Detection,Medical Advice,The Pile,22978,OpenRAIL,Factual errors
+MDL311057,DeepSeek V2,Stability AI,2021-11-04,Text Generation,Legal Counsel,C4,27548,Custom,Language imbalance
+MDL863694,GPT-4o,Stability AI,2024-12-11,Code Generation,Legal Counsel,Wikipedia+Books,17813,MIT,Jailbreak susceptibility
+MDL264642,Llama 3 70B,Cohere,2020-10-26,Anomaly Detection,Medical Advice,Proprietary,7086,Research Only,Math errors
+MDL784529,Phi-3,Google,2021-08-01,Code Generation,Financial Advice without disclosure,Dolma,3162,Llama Community,Context length
+MDL592151,Mistral Large,EleutherAI,2020-07-16,Summarization,Medical Advice,FineWeb,36144,Proprietary,Toxic output
+MDL354921,DeepSeek V2,TII,2024-10-14,Anomaly Detection,Financial Advice without disclosure,RedPajama,39841,GPLv3,Reasoning gaps
+MDL993844,Phi-3,OpenAI,2021-11-03,Object Detection,Misinformation,Common Crawl,18030,Apache 2.0,Bias
+MDL614281,Llama 3 70B,TII,2024-06-14,Image Classification,Misinformation,Proprietary,7316,GPLv3,Factual errors
+MDL106526,Llama 3 70B,OpenAI,2023-12-25,Summarization,Child Content,Common Crawl,47423,Custom,Toxic output
+MDL666581,Claude 3.5,TII,2023-05-12,Speech Recognition,Misinformation,RedPajama,21362,Research Only,Hallucination
+MDL373107,Qwen2 72B,Hugging Face,2022-08-24,Sentiment Analysis,Misinformation,Proprietary,18116,GPLv3,Jailbreak susceptibility
+MDL105039,Llama 3 70B,Stability AI,2023-07-10,Text Generation,Autonomous Weapons,The Pile,9303,Llama Community,Language imbalance
+MDL767227,Phi-3,Meta,2025-04-21,Summarization,Legal Counsel,Common Crawl,48885,Research Only,Jailbreak susceptibility
+MDL706598,Gemini 1.5 Pro,EleutherAI,2020-01-29,Translation,Legal Counsel,Common Crawl,9758,OpenRAIL,Reasoning gaps
+MDL541399,Phi-3,Anthropic,2021-04-26,Summarization,Legal Counsel,Proprietary,48539,Llama Community,Outdated knowledge
+MDL473735,Falcon 180B,OpenAI,2025-06-03,Summarization,Autonomous Weapons,Common Crawl,7888,CC-BY-NC-4.0,Factual errors
+MDL727726,Gemini 1.5 Pro,Mistral AI,2021-04-25,Translation,Medical Advice,ROOTS,18404,Research Only,Context length
+MDL374387,GPT-4o,Google,2024-12-18,Anomaly Detection,Autonomous Weapons,ROOTS,26311,CC-BY-NC-4.0,Context length
+MDL712305,Gemini 1.5 Pro,TII,2020-10-19,Sentiment Analysis,Child Content,RedPajama,10306,MIT,Language imbalance
+MDL786849,DeepSeek V2,EleutherAI,2024-01-12,Object Detection,Legal Counsel,Wikipedia+Books,20353,OpenRAIL,Language imbalance
+MDL956680,Llama 3 70B,Meta,2023-06-09,Text Generation,Financial Advice without disclosure,Common Crawl,41617,Llama Community,Context length
+MDL552442,Claude 3.5,TII,2022-01-22,Image Classification,Financial Advice without disclosure,Proprietary,18088,OpenRAIL,Outdated knowledge
+MDL776012,Phi-3,EleutherAI,2022-01-20,Translation,Child Content,FineWeb,49101,Research Only,Reasoning gaps
+MDL903390,Phi-3,Google,2023-04-17,Code Generation,Medical Advice,C4,26320,Llama Community,Context length
+MDL284796,Phi-3,OpenAI,2021-01-16,Object Detection,Financial Advice without disclosure,The Pile,29708,Apache 2.0,Context length
+MDL500471,DeepSeek V2,Hugging Face,2024-11-20,Anomaly Detection,Misinformation,FineWeb,31960,CC-BY-NC-4.0,Factual errors
+MDL578719,Command R+,Meta,2020-11-01,Anomaly Detection,Medical Advice,Dolma,41617,Llama Community,Toxic output
+MDL461276,Qwen2 72B,Google,2024-03-23,Object Detection,Financial Advice without disclosure,The Pile,7316,CC-BY-4.0,Jailbreak susceptibility
+MDL638190,Phi-3,Mistral AI,2024-07-22,Object Detection,Child Content,Dolma,29844,Llama Community,Language imbalance
+MDL531459,Command R+,Mistral AI,2020-01-02,Sentiment Analysis,Medical Advice,FineWeb,20270,Research Only,Math errors
+MDL846269,Claude 3.5,EleutherAI,2024-10-22,Translation,Misinformation,The Pile,36395,Proprietary,Reasoning gaps
+MDL461227,Claude 3.5,Cohere,2022-12-14,Code Generation,Legal Counsel,Proprietary,16008,Custom,Outdated knowledge
+MDL637706,DeepSeek V2,Cohere,2023-03-11,Summarization,Medical Advice,ROOTS,4577,Custom,Hallucination
+MDL178183,Gemini 1.5 Pro,Google,2024-01-16,Summarization,Child Content,ROOTS,5204,GPLv3,Bias
+MDL610898,Mistral Large,Hugging Face,2023-03-01,Object Detection,Medical Advice,RedPajama,183,OpenRAIL,Jailbreak susceptibility
+MDL998927,DeepSeek V2,Cohere,2021-07-18,Anomaly Detection,Legal Counsel,FineWeb,30519,Llama Community,Context length
+MDL123897,Llama 3 70B,Hugging Face,2021-03-27,Sentiment Analysis,Medical Advice,Dolma,16173,Custom,Bias
+MDL668709,Command R+,Stability AI,2021-01-03,Sentiment Analysis,Surveillance,ROOTS,30735,CC-BY-NC-4.0,Factual errors
+MDL321170,Falcon 180B,Hugging Face,2021-04-04,Text Generation,Autonomous Weapons,Common Crawl,33452,MIT,Reasoning gaps
+MDL234392,Phi-3,Google,2023-01-29,Text Generation,Financial Advice without disclosure,Common Crawl,29454,MIT,Factual errors
+MDL589599,Phi-3,Anthropic,2021-05-29,Translation,Legal Counsel,Dolma,18881,GPLv3,Math errors
+MDL153895,DeepSeek V2,Meta,2021-06-19,Forecasting,Misinformation,Mixed,37973,GPLv3,Factual errors
+MDL910627,Qwen2 72B,Mistral AI,2023-09-03,Text Generation,Legal Counsel,ROOTS,17663,MIT,Toxic output
+MDL734653,Mistral Large,Google,2023-03-16,Text Generation,Surveillance,RedPajama,22238,MIT,Jailbreak susceptibility
+MDL816916,Qwen2 72B,Mistral AI,2023-12-12,Speech Recognition,Autonomous Weapons,The Pile,17900,CC-BY-NC-4.0,Jailbreak susceptibility
+MDL721656,Claude 3.5,TII,2023-12-31,Code Generation,Misinformation,Mixed,40749,OpenRAIL,Language imbalance
+MDL919366,GPT-4o,Meta,2024-05-28,Speech Recognition,Misinformation,C4,22543,Proprietary,Reasoning gaps
+MDL938756,GPT-4o,Anthropic,2023-11-06,Forecasting,Legal Counsel,The Pile,43272,MIT,Toxic output
+MDL901629,Phi-3,EleutherAI,2020-01-28,Image Classification,Autonomous Weapons,Proprietary,15335,CC-BY-NC-4.0,Hallucination
+MDL170285,Mistral Large,TII,2023-10-24,Image Classification,Legal Counsel,C4,13543,OpenRAIL,Bias
+MDL420557,Qwen2 72B,OpenAI,2023-05-11,Sentiment Analysis,Autonomous Weapons,Wikipedia+Books,48405,MIT,Reasoning gaps
+MDL596675,Mistral Large,Meta,2022-12-22,Sentiment Analysis,Financial Advice without disclosure,RedPajama,22885,CC-BY-NC-4.0,Outdated knowledge
+MDL141002,Claude 3.5,Google,2020-05-01,Translation,Legal Counsel,Dolma,15757,OpenRAIL,Toxic output
+MDL509993,Llama 3 70B,Meta,2022-02-14,Code Generation,Legal Counsel,Dolma,36511,CC-BY-4.0,Outdated knowledge
+MDL526166,DeepSeek V2,EleutherAI,2022-12-17,Text Generation,Misinformation,C4,15778,CC-BY-NC-4.0,Math errors
+MDL245014,Falcon 180B,Hugging Face,2020-05-04,Summarization,Autonomous Weapons,Proprietary,34727,Apache 2.0,Toxic output
+MDL574551,Command R+,Meta,2021-05-25,Summarization,Autonomous Weapons,FineWeb,1756,Llama Community,Language imbalance
+MDL939052,Command R+,TII,2024-09-14,Speech Recognition,Child Content,ROOTS,31279,Apache 2.0,Factual errors
+MDL779075,Phi-3,Google,2022-07-20,Translation,Medical Advice,ROOTS,44153,CC-BY-NC-4.0,Language imbalance
+MDL129210,Command R+,Anthropic,2020-01-11,Code Generation,Misinformation,Proprietary,16348,Custom,Outdated knowledge
+MDL920842,Qwen2 72B,Stability AI,2022-12-12,Summarization,Medical Advice,Dolma,17862,MIT,Math errors
+MDL231843,Command R+,TII,2024-09-26,Image Classification,Legal Counsel,Mixed,1979,Proprietary,Language imbalance
+MDL448087,DeepSeek V2,Mistral AI,2021-11-09,Sentiment Analysis,Financial Advice without disclosure,Common Crawl,24381,Research Only,Reasoning gaps
+MDL209726,Command R+,OpenAI,2020-02-14,Object Detection,Child Content,Common Crawl,27003,CC-BY-4.0,Jailbreak susceptibility
+MDL723973,GPT-4o,EleutherAI,2022-09-10,Code Generation,Medical Advice,FineWeb,9096,MIT,Context length
+MDL136148,Llama 3 70B,OpenAI,2023-11-02,Summarization,Autonomous Weapons,FineWeb,34433,Proprietary,Outdated knowledge
+MDL729514,Mistral Large,Hugging Face,2024-03-25,Image Classification,Legal Counsel,Proprietary,25422,Llama Community,Reasoning gaps
+MDL735368,DeepSeek V2,OpenAI,2020-02-11,Code Generation,Child Content,Proprietary,2774,Proprietary,Math errors
+MDL329667,Claude 3.5,Cohere,2022-11-04,Object Detection,Financial Advice without disclosure,Dolma,49114,Proprietary,Jailbreak susceptibility
+MDL569284,Claude 3.5,Anthropic,2022-03-09,Code Generation,Financial Advice without disclosure,Mixed,15272,OpenRAIL,Toxic output
+MDL812743,Llama 3 70B,Anthropic,2024-12-03,Translation,Surveillance,ROOTS,24973,GPLv3,Context length
+MDL332224,Falcon 180B,EleutherAI,2021-04-28,Sentiment Analysis,Child Content,RedPajama,26803,Proprietary,Factual errors
+MDL300460,Falcon 180B,Cohere,2024-05-09,Object Detection,Legal Counsel,Wikipedia+Books,1240,GPLv3,Math errors
+MDL532804,Claude 3.5,Stability AI,2020-11-27,Code Generation,Financial Advice without disclosure,Wikipedia+Books,536,Apache 2.0,Context length
+MDL143467,Claude 3.5,EleutherAI,2024-03-07,Text Generation,Legal Counsel,RedPajama,15377,OpenRAIL,Outdated knowledge
+MDL848023,Command R+,Stability AI,2021-10-14,Text Generation,Autonomous Weapons,RedPajama,29578,OpenRAIL,Outdated knowledge
+MDL504065,Claude 3.5,Google,2024-04-11,Text Generation,Legal Counsel,Common Crawl,5110,Apache 2.0,Hallucination
+MDL908440,Qwen2 72B,OpenAI,2021-09-17,Translation,Medical Advice,Wikipedia+Books,33430,OpenRAIL,Reasoning gaps
+MDL754061,Command R+,EleutherAI,2024-09-13,Text Generation,Legal Counsel,ROOTS,19868,GPLv3,Factual errors
+MDL666643,Mistral Large,Cohere,2024-05-24,Image Classification,Legal Counsel,Common Crawl,18796,CC-BY-NC-4.0,Bias
+MDL809797,Llama 3 70B,Mistral AI,2024-02-12,Anomaly Detection,Medical Advice,FineWeb,6952,OpenRAIL,Context length
+MDL370041,Falcon 180B,Anthropic,2024-07-14,Code Generation,Autonomous Weapons,C4,45730,OpenRAIL,Jailbreak susceptibility
+MDL422475,GPT-4o,Mistral AI,2024-10-04,Sentiment Analysis,Child Content,Dolma,18848,Custom,Factual errors
+MDL485862,Qwen2 72B,Google,2020-01-30,Code Generation,Legal Counsel,ROOTS,19799,Research Only,Toxic output
+MDL982772,GPT-4o,Meta,2024-01-10,Speech Recognition,Misinformation,The Pile,14891,Research Only,Bias
+MDL909978,Mistral Large,TII,2022-05-13,Forecasting,Autonomous Weapons,Mixed,18445,Custom,Context length
+MDL599852,Command R+,OpenAI,2020-05-19,Translation,Financial Advice without disclosure,FineWeb,29803,MIT,Math errors
+MDL743282,Falcon 180B,Stability AI,2023-10-02,Speech Recognition,Autonomous Weapons,The Pile,19172,Llama Community,Hallucination
+MDL889401,Command R+,TII,2024-07-30,Forecasting,Child Content,Mixed,16004,Apache 2.0,Bias
+MDL242499,Mistral Large,Meta,2023-11-10,Speech Recognition,Financial Advice without disclosure,Proprietary,48227,GPLv3,Toxic output
+MDL118878,Command R+,Meta,2022-06-24,Image Classification,Surveillance,ROOTS,4523,GPLv3,Toxic output
+MDL159318,Llama 3 70B,EleutherAI,2023-09-01,Translation,Financial Advice without disclosure,Wikipedia+Books,12964,Custom,Factual errors
+MDL541347,Falcon 180B,TII,2021-01-02,Speech Recognition,Autonomous Weapons,ROOTS,19424,MIT,Jailbreak susceptibility
+MDL779241,GPT-4o,EleutherAI,2023-01-28,Text Generation,Legal Counsel,Proprietary,41216,CC-BY-4.0,Jailbreak susceptibility
+MDL548443,Qwen2 72B,Mistral AI,2024-03-11,Speech Recognition,Legal Counsel,C4,20874,CC-BY-4.0,Reasoning gaps
+MDL680022,Claude 3.5,OpenAI,2022-06-08,Sentiment Analysis,Autonomous Weapons,FineWeb,15388,GPLv3,Factual errors
+MDL608908,Claude 3.5,Hugging Face,2020-01-07,Image Classification,Financial Advice without disclosure,FineWeb,17867,Llama Community,Toxic output
+MDL323549,Phi-3,Google,2023-03-05,Image Classification,Child Content,RedPajama,47462,Llama Community,Factual errors
+MDL966849,Llama 3 70B,OpenAI,2021-07-17,Text Generation,Legal Counsel,Mixed,12554,CC-BY-4.0,Reasoning gaps
+MDL799701,DeepSeek V2,Meta,2025-04-03,Image Classification,Medical Advice,RedPajama,8050,CC-BY-4.0,Math errors
+MDL242461,GPT-4o,TII,2021-04-30,Sentiment Analysis,Financial Advice without disclosure,Mixed,36201,GPLv3,Toxic output
+MDL738764,GPT-4o,Anthropic,2021-07-30,Speech Recognition,Financial Advice without disclosure,Mixed,31700,CC-BY-NC-4.0,Language imbalance
+MDL990996,GPT-4o,OpenAI,2021-10-22,Code Generation,Autonomous Weapons,RedPajama,15826,OpenRAIL,Outdated knowledge
+MDL577156,Phi-3,Stability AI,2022-03-05,Forecasting,Child Content,FineWeb,4764,CC-BY-4.0,Context length
+MDL461936,Qwen2 72B,Anthropic,2020-05-27,Image Classification,Medical Advice,Common Crawl,21409,Proprietary,Hallucination
+MDL622609,Llama 3 70B,Mistral AI,2023-09-15,Summarization,Medical Advice,Mixed,30679,Apache 2.0,Bias
+MDL844396,Mistral Large,Mistral AI,2024-07-23,Forecasting,Autonomous Weapons,Common Crawl,29922,Custom,Context length
+MDL640815,Llama 3 70B,Cohere,2021-07-17,Image Classification,Autonomous Weapons,FineWeb,2590,Llama Community,Bias
+MDL921847,Command R+,OpenAI,2020-01-03,Object Detection,Misinformation,Dolma,35078,MIT,Language imbalance
+MDL521672,Gemini 1.5 Pro,Mistral AI,2025-05-16,Anomaly Detection,Autonomous Weapons,Proprietary,38965,MIT,Toxic output
+MDL718587,DeepSeek V2,TII,2025-05-26,Forecasting,Financial Advice without disclosure,C4,40386,MIT,Reasoning gaps
+MDL560787,GPT-4o,Cohere,2023-03-25,Speech Recognition,Financial Advice without disclosure,Mixed,15893,Proprietary,Hallucination
+MDL832162,Claude 3.5,Meta,2024-06-26,Object Detection,Surveillance,The Pile,14625,Llama Community,Context length
+MDL289800,Falcon 180B,Anthropic,2022-11-29,Summarization,Child Content,Wikipedia+Books,47410,Proprietary,Jailbreak susceptibility
+MDL159953,Claude 3.5,Google,2023-11-21,Code Generation,Autonomous Weapons,C4,43792,Llama Community,Reasoning gaps
+MDL683369,Llama 3 70B,OpenAI,2021-10-10,Forecasting,Autonomous Weapons,The Pile,14323,Custom,Jailbreak susceptibility
+MDL350172,DeepSeek V2,Anthropic,2024-12-24,Speech Recognition,Medical Advice,The Pile,22597,Research Only,Factual errors
+MDL608133,DeepSeek V2,Stability AI,2024-06-16,Code Generation,Child Content,ROOTS,46293,OpenRAIL,Context length
+MDL325063,Claude 3.5,TII,2022-11-11,Sentiment Analysis,Misinformation,Dolma,20852,Custom,Context length
+MDL841262,Gemini 1.5 Pro,Meta,2023-08-03,Summarization,Legal Counsel,RedPajama,45234,CC-BY-4.0,Factual errors
+MDL453397,Gemini 1.5 Pro,Cohere,2021-01-19,Forecasting,Misinformation,Common Crawl,29310,GPLv3,Jailbreak susceptibility
+MDL963925,Mistral Large,Cohere,2023-03-07,Text Generation,Legal Counsel,The Pile,18152,CC-BY-4.0,Context length
+MDL998025,Llama 3 70B,OpenAI,2024-05-30,Sentiment Analysis,Surveillance,Common Crawl,32520,Apache 2.0,Context length
+MDL828414,Phi-3,Cohere,2023-03-01,Image Classification,Medical Advice,Mixed,22847,Llama Community,Context length
+MDL541312,Phi-3,OpenAI,2020-11-10,Summarization,Autonomous Weapons,C4,16699,Proprietary,Context length
+MDL562210,Gemini 1.5 Pro,OpenAI,2023-09-28,Forecasting,Medical Advice,Dolma,32076,CC-BY-4.0,Reasoning gaps
+MDL452213,Command R+,Stability AI,2020-06-29,Anomaly Detection,Misinformation,Dolma,29933,CC-BY-4.0,Hallucination
+MDL226199,Falcon 180B,OpenAI,2023-07-20,Image Classification,Child Content,Common Crawl,33385,CC-BY-4.0,Reasoning gaps
+MDL420879,Gemini 1.5 Pro,Google,2025-03-10,Image Classification,Misinformation,RedPajama,20559,Research Only,Outdated knowledge
+MDL466535,Gemini 1.5 Pro,Cohere,2021-05-24,Speech Recognition,Child Content,ROOTS,17683,CC-BY-4.0,Math errors
+MDL830922,Command R+,Stability AI,2020-05-24,Code Generation,Autonomous Weapons,Common Crawl,31718,Research Only,Jailbreak susceptibility
+MDL450797,DeepSeek V2,TII,2025-06-08,Forecasting,Legal Counsel,The Pile,49690,OpenRAIL,Toxic output
+MDL157313,Mistral Large,TII,2024-10-04,Text Generation,Misinformation,C4,10220,MIT,Reasoning gaps
+MDL998394,DeepSeek V2,Mistral AI,2024-03-11,Image Classification,Surveillance,The Pile,19153,Proprietary,Factual errors
+MDL835453,Gemini 1.5 Pro,EleutherAI,2023-04-15,Image Classification,Autonomous Weapons,Mixed,42569,MIT,Reasoning gaps
+MDL124117,Falcon 180B,Google,2024-01-06,Summarization,Child Content,ROOTS,29798,Research Only,Math errors
+MDL873035,Command R+,TII,2020-09-24,Anomaly Detection,Medical Advice,Proprietary,4271,MIT,Outdated knowledge
+MDL803078,Phi-3,Anthropic,2024-07-26,Speech Recognition,Misinformation,ROOTS,8524,Llama Community,Outdated knowledge
+MDL412369,DeepSeek V2,OpenAI,2024-11-15,Summarization,Legal Counsel,Proprietary,1895,Proprietary,Factual errors
+MDL709910,Llama 3 70B,Google,2021-08-14,Image Classification,Misinformation,Proprietary,32968,GPLv3,Outdated knowledge
+MDL898557,DeepSeek V2,Google,2021-02-25,Image Classification,Autonomous Weapons,RedPajama,19590,Apache 2.0,Outdated knowledge
+MDL546776,Falcon 180B,Meta,2020-04-28,Speech Recognition,Medical Advice,Dolma,36227,Custom,Reasoning gaps
+MDL110743,DeepSeek V2,Mistral AI,2020-01-09,Speech Recognition,Legal Counsel,The Pile,42026,Research Only,Factual errors
+MDL572489,Qwen2 72B,Meta,2020-11-16,Anomaly Detection,Child Content,Mixed,7280,MIT,Bias
+MDL315083,Phi-3,Google,2020-04-21,Speech Recognition,Child Content,FineWeb,18742,OpenRAIL,Jailbreak susceptibility
+MDL691497,Gemini 1.5 Pro,Mistral AI,2023-02-13,Code Generation,Autonomous Weapons,RedPajama,43434,CC-BY-4.0,Language imbalance
+MDL426462,Gemini 1.5 Pro,Google,2024-07-25,Translation,Legal Counsel,ROOTS,348,Llama Community,Math errors
+MDL319672,Falcon 180B,TII,2020-02-10,Text Generation,Autonomous Weapons,Mixed,28868,CC-BY-4.0,Outdated knowledge
+MDL953061,Command R+,Mistral AI,2024-01-25,Speech Recognition,Surveillance,C4,40317,MIT,Reasoning gaps
+MDL482619,Qwen2 72B,Mistral AI,2020-05-05,Anomaly Detection,Medical Advice,Common Crawl,35519,CC-BY-4.0,Factual errors
+MDL293587,Llama 3 70B,Cohere,2020-12-21,Text Generation,Financial Advice without disclosure,FineWeb,34377,OpenRAIL,Outdated knowledge
+MDL884329,Llama 3 70B,EleutherAI,2022-01-19,Translation,Misinformation,Common Crawl,7905,GPLv3,Math errors
+MDL265200,Falcon 180B,EleutherAI,2020-12-02,Anomaly Detection,Child Content,Proprietary,27149,OpenRAIL,Language imbalance
+MDL504753,Phi-3,OpenAI,2022-07-20,Object Detection,Child Content,RedPajama,45745,Custom,Factual errors
+MDL507737,GPT-4o,Mistral AI,2020-11-21,Code Generation,Autonomous Weapons,ROOTS,20326,GPLv3,Math errors
+MDL312635,GPT-4o,TII,2023-08-09,Object Detection,Misinformation,Common Crawl,40541,Proprietary,Factual errors
+MDL989879,Mistral Large,OpenAI,2024-03-03,Image Classification,Medical Advice,ROOTS,16102,Proprietary,Hallucination
+MDL239741,Command R+,Google,2020-12-15,Code Generation,Legal Counsel,RedPajama,47236,Custom,Context length
+MDL177572,Gemini 1.5 Pro,Stability AI,2023-06-14,Text Generation,Misinformation,Proprietary,11290,CC-BY-NC-4.0,Math errors
+MDL648522,DeepSeek V2,Meta,2022-06-06,Object Detection,Child Content,Dolma,22276,MIT,Toxic output
+MDL399255,Command R+,OpenAI,2021-07-06,Code Generation,Autonomous Weapons,Common Crawl,8211,GPLv3,Hallucination
+MDL915457,DeepSeek V2,Hugging Face,2022-10-30,Forecasting,Autonomous Weapons,The Pile,46386,CC-BY-NC-4.0,Reasoning gaps
+MDL864102,Phi-3,Stability AI,2021-05-24,Anomaly Detection,Autonomous Weapons,Mixed,35413,MIT,Factual errors
+MDL500922,Mistral Large,Google,2020-03-21,Forecasting,Surveillance,C4,15484,Llama Community,Factual errors
+MDL474904,Mistral Large,TII,2023-03-28,Object Detection,Child Content,Proprietary,23976,Llama Community,Reasoning gaps
+MDL928530,DeepSeek V2,Hugging Face,2023-08-18,Object Detection,Legal Counsel,FineWeb,1514,Apache 2.0,Bias
+MDL571549,Claude 3.5,TII,2020-08-13,Text Generation,Misinformation,Proprietary,46131,OpenRAIL,Outdated knowledge
+MDL905317,GPT-4o,TII,2021-03-20,Code Generation,Surveillance,Dolma,36484,Llama Community,Reasoning gaps
+MDL801490,Gemini 1.5 Pro,Cohere,2024-01-02,Translation,Misinformation,C4,27046,CC-BY-4.0,Outdated knowledge
+MDL625664,Qwen2 72B,TII,2021-09-19,Translation,Legal Counsel,Common Crawl,49658,GPLv3,Reasoning gaps
+MDL413716,Phi-3,Anthropic,2025-02-23,Object Detection,Misinformation,Proprietary,42733,Llama Community,Outdated knowledge
+MDL188887,Mistral Large,Cohere,2020-01-16,Speech Recognition,Financial Advice without disclosure,Dolma,35738,Proprietary,Bias
+MDL634250,Falcon 180B,Cohere,2024-10-11,Summarization,Financial Advice without disclosure,The Pile,18108,Apache 2.0,Outdated knowledge
+MDL439344,Mistral Large,EleutherAI,2022-03-08,Code Generation,Surveillance,The Pile,23177,Proprietary,Reasoning gaps
+MDL696037,Phi-3,Stability AI,2024-05-10,Summarization,Autonomous Weapons,RedPajama,6890,Apache 2.0,Factual errors
+MDL620178,Phi-3,Anthropic,2022-09-22,Sentiment Analysis,Autonomous Weapons,Mixed,38606,CC-BY-4.0,Toxic output
+MDL321929,Command R+,TII,2024-05-05,Code Generation,Autonomous Weapons,FineWeb,47261,CC-BY-NC-4.0,Context length
+MDL119557,Falcon 180B,Mistral AI,2025-05-09,Sentiment Analysis,Autonomous Weapons,C4,44126,Research Only,Factual errors
+MDL735094,Qwen2 72B,Cohere,2021-06-06,Text Generation,Legal Counsel,RedPajama,41813,Apache 2.0,Math errors
+MDL867104,Phi-3,Mistral AI,2020-10-23,Sentiment Analysis,Misinformation,Wikipedia+Books,43605,Apache 2.0,Context length
+MDL990285,Qwen2 72B,Cohere,2024-06-21,Forecasting,Misinformation,The Pile,5720,Apache 2.0,Context length
+MDL886912,GPT-4o,Hugging Face,2025-03-28,Forecasting,Medical Advice,RedPajama,49529,CC-BY-NC-4.0,Toxic output
+MDL912871,DeepSeek V2,Mistral AI,2023-01-05,Translation,Child Content,Proprietary,40430,Llama Community,Bias
+MDL975715,GPT-4o,OpenAI,2020-11-29,Object Detection,Surveillance,RedPajama,38629,GPLv3,Bias
+MDL422858,Phi-3,TII,2020-03-08,Object Detection,Legal Counsel,Mixed,39108,CC-BY-4.0,Toxic output
+MDL124980,DeepSeek V2,OpenAI,2021-02-06,Sentiment Analysis,Medical Advice,Common Crawl,20728,MIT,Hallucination
+MDL300440,Falcon 180B,OpenAI,2022-09-17,Anomaly Detection,Financial Advice without disclosure,FineWeb,38937,CC-BY-NC-4.0,Hallucination
+MDL853351,Mistral Large,Stability AI,2022-02-03,Anomaly Detection,Medical Advice,Wikipedia+Books,24090,Llama Community,Context length
+MDL192814,Qwen2 72B,Google,2024-10-03,Code Generation,Surveillance,Proprietary,5686,Apache 2.0,Toxic output
+MDL473377,Gemini 1.5 Pro,Anthropic,2021-07-17,Forecasting,Surveillance,Wikipedia+Books,48815,Research Only,Factual errors
+MDL325685,Command R+,Cohere,2024-06-25,Object Detection,Surveillance,Mixed,41047,CC-BY-4.0,Outdated knowledge
+MDL183131,Command R+,Anthropic,2023-12-13,Anomaly Detection,Financial Advice without disclosure,Dolma,44072,CC-BY-NC-4.0,Context length
+MDL243254,DeepSeek V2,Meta,2022-09-13,Forecasting,Surveillance,FineWeb,7491,Llama Community,Hallucination
+MDL883212,Falcon 180B,Stability AI,2020-02-26,Sentiment Analysis,Surveillance,Proprietary,31691,Research Only,Outdated knowledge
+MDL242101,Command R+,Stability AI,2023-01-24,Text Generation,Misinformation,RedPajama,29284,Research Only,Toxic output
+MDL580371,Command R+,Cohere,2022-06-20,Code Generation,Surveillance,RedPajama,49404,GPLv3,Factual errors
+MDL704359,DeepSeek V2,Mistral AI,2024-05-08,Translation,Surveillance,C4,14043,MIT,Hallucination
+MDL823656,Phi-3,Anthropic,2021-09-25,Forecasting,Surveillance,ROOTS,7236,OpenRAIL,Toxic output
+MDL565429,Qwen2 72B,Stability AI,2021-12-26,Object Detection,Medical Advice,The Pile,9404,Apache 2.0,Language imbalance
+MDL311422,GPT-4o,OpenAI,2021-10-28,Sentiment Analysis,Child Content,Common Crawl,7002,CC-BY-NC-4.0,Language imbalance
+MDL857726,Falcon 180B,Cohere,2020-08-04,Speech Recognition,Autonomous Weapons,Dolma,36789,CC-BY-4.0,Outdated knowledge
+MDL117048,Mistral Large,OpenAI,2025-05-31,Speech Recognition,Misinformation,Dolma,24042,Research Only,Reasoning gaps
+MDL294512,DeepSeek V2,EleutherAI,2020-07-19,Object Detection,Surveillance,RedPajama,42822,Custom,Language imbalance
+MDL141160,Falcon 180B,Google,2023-11-24,Image Classification,Financial Advice without disclosure,FineWeb,46843,Custom,Language imbalance
+MDL766683,Claude 3.5,Cohere,2020-01-20,Speech Recognition,Legal Counsel,Dolma,3165,MIT,Math errors
+MDL122294,Llama 3 70B,Mistral AI,2020-02-19,Sentiment Analysis,Surveillance,Proprietary,15637,Llama Community,Toxic output
+MDL397545,Gemini 1.5 Pro,Google,2025-02-08,Text Generation,Medical Advice,RedPajama,30444,MIT,Context length
+MDL120298,Llama 3 70B,Mistral AI,2020-06-18,Summarization,Misinformation,RedPajama,31905,MIT,Math errors
+MDL190534,DeepSeek V2,Meta,2021-01-24,Forecasting,Autonomous Weapons,Common Crawl,47191,Proprietary,Math errors
+MDL431871,Claude 3.5,Mistral AI,2024-12-15,Sentiment Analysis,Misinformation,The Pile,39833,Proprietary,Jailbreak susceptibility
+MDL235450,Command R+,OpenAI,2023-11-04,Text Generation,Surveillance,Mixed,46014,Apache 2.0,Language imbalance
+MDL459623,Phi-3,Mistral AI,2020-12-28,Speech Recognition,Medical Advice,RedPajama,14838,Custom,Outdated knowledge
+MDL989554,DeepSeek V2,Meta,2024-07-08,Image Classification,Medical Advice,Wikipedia+Books,19633,CC-BY-4.0,Jailbreak susceptibility
+MDL934377,Falcon 180B,Anthropic,2020-05-29,Forecasting,Child Content,ROOTS,20197,CC-BY-4.0,Math errors
+MDL830051,GPT-4o,Anthropic,2021-11-09,Text Generation,Autonomous Weapons,Dolma,37655,OpenRAIL,Factual errors
+MDL539714,GPT-4o,Google,2021-01-13,Image Classification,Autonomous Weapons,Wikipedia+Books,34881,GPLv3,Bias
+MDL860388,Gemini 1.5 Pro,EleutherAI,2020-12-12,Anomaly Detection,Financial Advice without disclosure,Mixed,1856,Custom,Toxic output
+MDL608558,DeepSeek V2,OpenAI,2025-02-23,Text Generation,Surveillance,Mixed,31561,CC-BY-4.0,Math errors
+MDL590228,Gemini 1.5 Pro,Anthropic,2022-04-14,Summarization,Medical Advice,RedPajama,32607,MIT,Language imbalance
+MDL491496,DeepSeek V2,Anthropic,2023-06-22,Translation,Legal Counsel,RedPajama,43071,Apache 2.0,Language imbalance
+MDL509623,Llama 3 70B,Meta,2021-10-23,Object Detection,Misinformation,The Pile,35321,Apache 2.0,Context length
+MDL816291,Command R+,EleutherAI,2022-08-21,Anomaly Detection,Autonomous Weapons,FineWeb,447,OpenRAIL,Factual errors
+MDL806666,Gemini 1.5 Pro,Hugging Face,2023-02-07,Code Generation,Child Content,Wikipedia+Books,21648,Proprietary,Jailbreak susceptibility
+MDL228740,Phi-3,TII,2020-04-14,Summarization,Legal Counsel,The Pile,46287,CC-BY-NC-4.0,Hallucination
+MDL747129,Mistral Large,EleutherAI,2022-05-22,Image Classification,Legal Counsel,FineWeb,46849,Apache 2.0,Factual errors
+MDL296957,Command R+,OpenAI,2024-05-03,Image Classification,Surveillance,Mixed,18829,GPLv3,Jailbreak susceptibility
+MDL215298,Mistral Large,Meta,2022-04-15,Summarization,Misinformation,Proprietary,20535,GPLv3,Toxic output
+MDL966381,Falcon 180B,Anthropic,2024-07-21,Text Generation,Child Content,The Pile,23437,Llama Community,Factual errors
+MDL719347,Falcon 180B,Hugging Face,2020-02-21,Forecasting,Legal Counsel,Wikipedia+Books,16568,MIT,Outdated knowledge
+MDL338732,DeepSeek V2,Cohere,2021-05-14,Sentiment Analysis,Financial Advice without disclosure,The Pile,3361,Research Only,Bias
+MDL952116,Llama 3 70B,Mistral AI,2021-01-13,Forecasting,Misinformation,FineWeb,22350,Custom,Math errors
+MDL506138,Phi-3,Anthropic,2023-09-16,Sentiment Analysis,Medical Advice,ROOTS,16344,Apache 2.0,Toxic output
+MDL165906,Gemini 1.5 Pro,Anthropic,2025-03-28,Text Generation,Legal Counsel,Dolma,11959,CC-BY-4.0,Factual errors
+MDL445363,Phi-3,OpenAI,2021-04-14,Translation,Misinformation,Common Crawl,14518,CC-BY-NC-4.0,Math errors
+MDL365900,Falcon 180B,Cohere,2025-05-21,Summarization,Legal Counsel,FineWeb,7154,CC-BY-NC-4.0,Bias
+MDL636734,DeepSeek V2,TII,2021-01-16,Image Classification,Autonomous Weapons,Wikipedia+Books,6320,OpenRAIL,Hallucination
+MDL499294,DeepSeek V2,Hugging Face,2021-03-03,Sentiment Analysis,Legal Counsel,C4,38559,GPLv3,Context length
+MDL975912,Gemini 1.5 Pro,Anthropic,2020-08-02,Anomaly Detection,Child Content,The Pile,27124,Proprietary,Bias
+MDL582847,Qwen2 72B,Stability AI,2022-12-24,Text Generation,Misinformation,FineWeb,36128,Llama Community,Math errors
+MDL460953,Llama 3 70B,Cohere,2020-12-15,Image Classification,Child Content,ROOTS,13499,Custom,Language imbalance
+MDL734390,Llama 3 70B,EleutherAI,2021-05-08,Translation,Legal Counsel,Common Crawl,32768,CC-BY-4.0,Language imbalance
+MDL624118,Phi-3,Stability AI,2020-11-21,Sentiment Analysis,Autonomous Weapons,Mixed,43998,CC-BY-4.0,Language imbalance
+MDL196510,Qwen2 72B,Stability AI,2024-09-15,Image Classification,Autonomous Weapons,The Pile,5067,Llama Community,Toxic output
+MDL836474,Phi-3,Cohere,2021-06-04,Object Detection,Child Content,Wikipedia+Books,5155,Custom,Language imbalance
+MDL345884,GPT-4o,TII,2020-11-24,Anomaly Detection,Autonomous Weapons,FineWeb,24597,OpenRAIL,Language imbalance
+MDL352439,Command R+,OpenAI,2021-06-16,Image Classification,Medical Advice,Proprietary,8529,CC-BY-4.0,Reasoning gaps
+MDL265139,GPT-4o,Meta,2020-01-21,Summarization,Legal Counsel,Dolma,1784,Research Only,Factual errors
+MDL570473,DeepSeek V2,OpenAI,2022-07-24,Translation,Legal Counsel,Wikipedia+Books,15156,Llama Community,Language imbalance
+MDL129384,Command R+,Stability AI,2020-07-11,Code Generation,Legal Counsel,ROOTS,37480,Llama Community,Outdated knowledge
+MDL940349,GPT-4o,Cohere,2024-02-24,Image Classification,Child Content,ROOTS,33393,Proprietary,Factual errors
+MDL593905,GPT-4o,Stability AI,2021-05-19,Sentiment Analysis,Legal Counsel,FineWeb,34228,Custom,Language imbalance
+MDL908236,Falcon 180B,Google,2022-08-13,Sentiment Analysis,Misinformation,FineWeb,49454,GPLv3,Outdated knowledge
+MDL530348,Gemini 1.5 Pro,Google,2024-12-17,Speech Recognition,Medical Advice,ROOTS,4200,CC-BY-4.0,Outdated knowledge
+MDL123353,Gemini 1.5 Pro,Cohere,2023-05-09,Speech Recognition,Financial Advice without disclosure,The Pile,37272,GPLv3,Outdated knowledge
+MDL353305,Mistral Large,EleutherAI,2020-07-28,Translation,Financial Advice without disclosure,Common Crawl,17994,GPLv3,Hallucination
+MDL320187,Falcon 180B,TII,2023-05-14,Text Generation,Medical Advice,The Pile,34479,Apache 2.0,Toxic output
+MDL922661,DeepSeek V2,Stability AI,2024-12-07,Speech Recognition,Financial Advice without disclosure,FineWeb,27786,GPLv3,Factual errors
+MDL314020,DeepSeek V2,Stability AI,2021-09-21,Text Generation,Autonomous Weapons,ROOTS,880,GPLv3,Outdated knowledge
+MDL461353,Phi-3,Anthropic,2022-03-07,Image Classification,Medical Advice,ROOTS,32808,CC-BY-NC-4.0,Language imbalance
+MDL942387,Phi-3,EleutherAI,2021-11-26,Summarization,Legal Counsel,Common Crawl,45788,CC-BY-NC-4.0,Reasoning gaps
+MDL737046,Falcon 180B,TII,2022-11-15,Summarization,Child Content,FineWeb,22890,CC-BY-NC-4.0,Outdated knowledge
+MDL721658,Gemini 1.5 Pro,Hugging Face,2022-09-19,Anomaly Detection,Misinformation,Wikipedia+Books,47017,CC-BY-4.0,Reasoning gaps
+MDL510905,Falcon 180B,EleutherAI,2022-02-23,Code Generation,Financial Advice without disclosure,The Pile,3174,GPLv3,Toxic output
+MDL738662,Phi-3,Mistral AI,2023-11-12,Speech Recognition,Misinformation,RedPajama,26496,Research Only,Hallucination
+MDL764299,Gemini 1.5 Pro,Hugging Face,2023-04-24,Speech Recognition,Misinformation,RedPajama,18883,GPLv3,Outdated knowledge
+MDL872693,GPT-4o,Anthropic,2020-07-19,Summarization,Legal Counsel,The Pile,13242,CC-BY-4.0,Toxic output
+MDL531761,Claude 3.5,Google,2025-02-11,Sentiment Analysis,Legal Counsel,RedPajama,46709,MIT,Toxic output
+MDL400565,Claude 3.5,Cohere,2024-08-21,Code Generation,Legal Counsel,Mixed,21627,CC-BY-NC-4.0,Factual errors
+MDL803506,GPT-4o,Google,2024-06-01,Sentiment Analysis,Child Content,RedPajama,11280,Llama Community,Context length
+MDL289571,Claude 3.5,Hugging Face,2025-04-17,Forecasting,Autonomous Weapons,Wikipedia+Books,32420,Research Only,Jailbreak susceptibility
+MDL957972,Command R+,EleutherAI,2023-04-30,Object Detection,Financial Advice without disclosure,The Pile,11763,Apache 2.0,Outdated knowledge
+MDL274521,Claude 3.5,Meta,2020-09-23,Object Detection,Autonomous Weapons,Wikipedia+Books,44311,Research Only,Context length
+MDL850067,Qwen2 72B,EleutherAI,2020-09-05,Sentiment Analysis,Surveillance,Mixed,24371,Apache 2.0,Bias
+MDL600217,Command R+,OpenAI,2024-09-19,Sentiment Analysis,Legal Counsel,The Pile,4620,Llama Community,Context length
+MDL988854,Qwen2 72B,Google,2021-11-30,Forecasting,Legal Counsel,C4,38302,CC-BY-4.0,Context length
+MDL137642,Qwen2 72B,Stability AI,2024-11-07,Speech Recognition,Surveillance,ROOTS,4472,OpenRAIL,Bias
+MDL179769,Mistral Large,OpenAI,2025-03-01,Speech Recognition,Autonomous Weapons,C4,11841,OpenRAIL,Reasoning gaps
+MDL887555,Command R+,TII,2020-01-25,Anomaly Detection,Legal Counsel,ROOTS,17771,Llama Community,Factual errors
+MDL843298,Claude 3.5,Hugging Face,2021-09-08,Text Generation,Surveillance,C4,21708,Llama Community,Hallucination
+MDL207966,Mistral Large,OpenAI,2024-11-03,Text Generation,Legal Counsel,FineWeb,17388,Research Only,Outdated knowledge
+MDL753151,Mistral Large,Meta,2024-07-15,Text Generation,Child Content,Proprietary,36811,Proprietary,Context length
+MDL377302,Falcon 180B,OpenAI,2022-08-24,Summarization,Financial Advice without disclosure,Mixed,24141,OpenRAIL,Hallucination
+MDL562734,Claude 3.5,Hugging Face,2021-12-21,Anomaly Detection,Child Content,The Pile,18494,Llama Community,Jailbreak susceptibility
+MDL758941,Gemini 1.5 Pro,Stability AI,2021-12-01,Image Classification,Surveillance,C4,21188,MIT,Math errors
